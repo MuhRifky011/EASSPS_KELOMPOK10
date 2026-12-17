@@ -1,0 +1,182 @@
+[
+  {
+    "file": "figures/bonus_drift_rmse.pdf",
+    "sha256": "8012d9ed2c53db5f97837fdd89e9d396e3c71636da492e64314944c49d46c579",
+    "sumber": "RUN_FULL_CO/bonus/bonus_drift_rmse.pdf"
+  },
+  {
+    "file": "figures/bonus_drift_rmse.png",
+    "sha256": "e8294d6d64fb8436951d8cc549c6ecd245261e682c8f37a4bf6e2d740db28548",
+    "sumber": "RUN_FULL_CO/bonus/bonus_drift_rmse.png"
+  },
+  {
+    "file": "figures/fir_anti_alias_frequency_response.pdf",
+    "sha256": "51213017759ebf2d6068751ac2539f221a60892d43568e5876f2cea8fece8ec5",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_3_fir_decimation_fir_anti_alias_frequency_response.pdf"
+  },
+  {
+    "file": "figures/fir_anti_alias_frequency_response.png",
+    "sha256": "8dcdef64fbe461409e00502fda6a08862b36d017cdd6b86e53980380fdc000a0",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_3_fir_decimation_fir_anti_alias_frequency_response.png"
+  },
+  {
+    "file": "figures/grid_uniform_100hz.pdf",
+    "sha256": "bb25cd9b2b29d882f4fb59c437e563629bc7351a91db6c2278aa324fef6ec770",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_1_uniform_grid_grid_uniform_100hz.pdf"
+  },
+  {
+    "file": "figures/grid_uniform_100hz.png",
+    "sha256": "5b43db450990aaa37ad8b73643e0a26c910c9a934494e58ec494fd90435e5977",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_1_uniform_grid_grid_uniform_100hz.png"
+  },
+  {
+    "file": "figures/part2_measured_vs_simulated.pdf",
+    "sha256": "42e91e5a179adb15f825edbbb721665fc1f7055cb80d8f855684c5cdf6c59524",
+    "sumber": "RUN_FULL_CO/part2/part2_measured_vs_simulated.pdf"
+  },
+  {
+    "file": "figures/part2_measured_vs_simulated.png",
+    "sha256": "c65f08073ac1a0716ea43b47337eb990beca46a79282e29da0bb1da24d382448",
+    "sumber": "RUN_FULL_CO/part2/part2_measured_vs_simulated.png"
+  },
+  {
+    "file": "figures/part3_rmse_heatmap.pdf",
+    "sha256": "59b6f6d50d21578fe1acf4f8d970bd55a22187400f1ca5c82acc86a0d7e54160",
+    "sumber": "RUN_FULL_CO/part3/part3_rmse_heatmap.pdf"
+  },
+  {
+    "file": "figures/part3_rmse_heatmap.png",
+    "sha256": "27ade1cd8bd5bba236da2a1161014232607a03eb51c2c560b06bdeadbc5b0cc1",
+    "sumber": "RUN_FULL_CO/part3/part3_rmse_heatmap.png"
+  },
+  {
+    "file": "figures/part3_true_vs_predicted.pdf",
+    "sha256": "803d2a3f6ef2eddf8bd665600275803fc5cc522cc82c8f8577b0a10d02b4954d",
+    "sumber": "RUN_FULL_CO/part3/part3_true_vs_predicted.pdf"
+  },
+  {
+    "file": "figures/part3_true_vs_predicted.png",
+    "sha256": "8b6242eb800cdc4e0183c842c69e0255fb8beed0b92bc1cb41fa9092dc2e2248",
+    "sumber": "RUN_FULL_CO/part3/part3_true_vs_predicted.png"
+  },
+  {
+    "file": "figures/part4_exp101_frequency_validation.pdf",
+    "sha256": "440cf9f8e8ff4761eda40a3452dba0fe49d2acbbce6186716c5bc28aef47ab4c",
+    "sumber": "RUN_FULL_CO/part4/part4_exp101_frequency_validation.pdf"
+  },
+  {
+    "file": "figures/part4_exp101_frequency_validation.png",
+    "sha256": "6d2cac98f3e5b1810af48de2e3012b4724b5ecc51c2063d4760e1964f2bff206",
+    "sumber": "RUN_FULL_CO/part4/part4_exp101_frequency_validation.png"
+  },
+  {
+    "file": "figures/part4_exp101_latent_and_fit.pdf",
+    "sha256": "007438b085eb3a27ff3f64b2b9951b482ea91f7fa6094df43a2e763dfbe4867c",
+    "sumber": "RUN_FULL_CO/part4/part4_exp101_latent_and_fit.pdf"
+  },
+  {
+    "file": "figures/part4_exp101_latent_and_fit.png",
+    "sha256": "efaa53ca48d257c16dc666a7c2ef83ba80caa8eb5c81ebaa0a30a2ff4193f85f",
+    "sumber": "RUN_FULL_CO/part4/part4_exp101_latent_and_fit.png"
+  },
+  {
+    "file": "figures/part4_exp103_frequency_validation.pdf",
+    "sha256": "1f3c8c387b0b686d94cdea8c24bd68b7e3b0416a451a9421776795bc4d441726",
+    "sumber": "RUN_FULL_CO/part4/part4_exp103_frequency_validation.pdf"
+  },
+  {
+    "file": "figures/part4_exp103_frequency_validation.png",
+    "sha256": "38abd20b626b93fdd3a5b75bdf08981b2f22b7b9f39ff59a29f77f5d68df570a",
+    "sumber": "RUN_FULL_CO/part4/part4_exp103_frequency_validation.png"
+  },
+  {
+    "file": "figures/part4_exp103_latent_and_fit.pdf",
+    "sha256": "b9dd2bf09730339721fd8333cb912da907ec37cc028e6aa6e7bc76a4d21538f9",
+    "sumber": "RUN_FULL_CO/part4/part4_exp103_latent_and_fit.pdf"
+  },
+  {
+    "file": "figures/part4_exp103_latent_and_fit.png",
+    "sha256": "56e1e06a04c18e517f172936edee51acd44d08a99ce9190420caff989602a87f",
+    "sumber": "RUN_FULL_CO/part4/part4_exp103_latent_and_fit.png"
+  },
+  {
+    "file": "figures/part4_exp104_frequency_validation.pdf",
+    "sha256": "e1748f3af6e9d25fbf5f1c460fc6127f849e749f2e24806499437bed9d216dd8",
+    "sumber": "RUN_FULL_CO/part4/part4_exp104_frequency_validation.pdf"
+  },
+  {
+    "file": "figures/part4_exp104_frequency_validation.png",
+    "sha256": "cfc11b2b05e449009a885384b13c3be97e0a4edca89b8928bbd829ae6301136c",
+    "sumber": "RUN_FULL_CO/part4/part4_exp104_frequency_validation.png"
+  },
+  {
+    "file": "figures/part4_exp104_latent_and_fit.pdf",
+    "sha256": "8fb03289fcad15f6cb620800d71cd592e8cfe48ee646942980a0f5366a4a4def",
+    "sumber": "RUN_FULL_CO/part4/part4_exp104_latent_and_fit.pdf"
+  },
+  {
+    "file": "figures/part4_exp104_latent_and_fit.png",
+    "sha256": "96f0af7c5a40847bccd32fcbe7b897cb40d295eb555057585a16f9c9e7e20e16",
+    "sumber": "RUN_FULL_CO/part4/part4_exp104_latent_and_fit.png"
+  },
+  {
+    "file": "figures/part4_input_5hz.pdf",
+    "sha256": "86dc99b36149983ce61af79d776ebf9ebc6f1e3036fe14b087300ca27ebba5ee",
+    "sumber": "RUN_FULL_CO/part4/part4_input_5hz.pdf"
+  },
+  {
+    "file": "figures/part4_input_5hz.png",
+    "sha256": "6fe3863389ef27d44902d12701af50e322ec2428fb086ea45b480a002d2ceb17",
+    "sumber": "RUN_FULL_CO/part4/part4_input_5hz.png"
+  },
+  {
+    "file": "figures/psd_100hz.pdf",
+    "sha256": "2d915bd1f1c77af2f2558b52621a78de7fb0797224b39fad1be0306117dd093c",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_2_welch_psd_psd_100hz.pdf"
+  },
+  {
+    "file": "figures/psd_100hz.png",
+    "sha256": "6b7957211a458b9e226f097aece3605feeb270943528417ff17753f121417294",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_2_welch_psd_psd_100hz.png"
+  },
+  {
+    "file": "figures/sg_derivative_comparison.pdf",
+    "sha256": "6d0bc7bc32e23cbb78f6dd1394fa68fc70d0d8defcb796bb95874594c19de20f",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_4_sg_derivative_sg_derivative_comparison.pdf"
+  },
+  {
+    "file": "figures/sg_derivative_comparison.png",
+    "sha256": "b7ec78f417316dd5411239b656e1837c05c84f8428b8dabcec516feeccee95a0",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_4_sg_derivative_sg_derivative_comparison.png"
+  },
+  {
+    "file": "figures/step_response_example.pdf",
+    "sha256": "0c4b28d0c78faffd9b9e5036aeeb778198104dbf26a452372999820a7b729fd8",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_5_step_response_step_response_example.pdf"
+  },
+  {
+    "file": "figures/step_response_example.png",
+    "sha256": "c2261e3bc84b72254b5e4cd62a429765c98ae47e021111f60101dae0807316c0",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_5_step_response_step_response_example.png"
+  },
+  {
+    "file": "figures/uci308_low_high_components.pdf",
+    "sha256": "8f5cfcd9963fab409f2230b5affe361b6017a195717b94ceb2a864a007df6c48",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_6_uci308_spectrum_uci308_low_high_components.pdf"
+  },
+  {
+    "file": "figures/uci308_low_high_components.png",
+    "sha256": "e4c58bc63c32a070c2a28f7f0b0462674c2fa76e250e4e437a22cf39dd998ef9",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_6_uci308_spectrum_uci308_low_high_components.png"
+  },
+  {
+    "file": "figures/uci308_spectrum.pdf",
+    "sha256": "de7590d0cfe9b2b8d2069a11197f339b00d80a25ec32a00deb5eb9e953476cc6",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_6_uci308_spectrum_uci308_spectrum.pdf"
+  },
+  {
+    "file": "figures/uci308_spectrum.png",
+    "sha256": "b27e04c456cc798417e39e3aafa7a47c40689a37361abc453b42a49ffd8beea2",
+    "sumber": "RUN_FULL_CO/report_assets/figures/1_6_uci308_spectrum_uci308_spectrum.png"
+  }
+]
