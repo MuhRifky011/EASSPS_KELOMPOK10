@@ -1,0 +1,73 @@
+{
+  "uci322": {
+    "files": [
+      {
+        "name": "ethylene_CO.txt",
+        "bytes": 642945087
+      },
+      {
+        "name": "ethylene_methane.txt",
+        "bytes": 638311247
+      }
+    ],
+    "compressed_bytes": 369001314
+  },
+  "uci308": {
+    "files": [
+      {
+        "name": "features.csv",
+        "bytes": 206294
+      },
+      {
+        "name": "rawdata.csv.gz",
+        "bytes": 4759977
+      }
+    ],
+    "compressed_bytes": 4790478
+  },
+  "uci270": {
+    "files": [
+      {
+        "name": "batch10.dat",
+        "bytes": 6086679
+      },
+      {
+        "name": "batch9.dat",
+        "bytes": 791293
+      },
+      {
+        "name": "batch8.dat",
+        "bytes": 495298
+      },
+      {
+        "name": "batch7.dat",
+        "bytes": 6159116
+      },
+      {
+        "name": "batch6.dat",
+        "bytes": 3928247
+      },
+      {
+        "name": "batch5.dat",
+        "bytes": 341379
+      },
+      {
+        "name": "batch4.dat",
+        "bytes": 278400
+      },
+      {
+        "name": "batch3.dat",
+        "bytes": 2725224
+      },
+      {
+        "name": "batch2.dat",
+        "bytes": 2134300
+      },
+      {
+        "name": "batch1.dat",
+        "bytes": 757889
+      }
+    ],
+    "compressed_bytes": 10118308
+  }
+}

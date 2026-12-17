@@ -1,0 +1,8 @@
+{
+  "tau_alpha": {
+    "0.001": 999.4999166249736,
+    "0.01": 99.49916247342216,
+    "0.1": 9.491221581029903
+  },
+  "formula": "tau=-Ts/log(1-alpha); Ts is unknown for the temporal raw signal, values in sample periods."
+}

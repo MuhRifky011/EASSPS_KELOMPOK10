@@ -1,0 +1,16 @@
+{
+  "sampling_hz": 1.0,
+  "channel": 1,
+  "results": {
+    "window_11": {
+      "derivative_std": 17.568500652417747,
+      "difference_std": 18.06242971413527,
+      "roughness_ratio": 0.9726543400010046
+    },
+    "window_31": {
+      "derivative_std": 16.793550540285583,
+      "difference_std": 18.06242971413527,
+      "roughness_ratio": 0.9297503606141306
+    }
+  }
+}
