@@ -1,39 +1,86 @@
-# EAS SPS / PINN Laboratory
+EAS SPS — Physics-Informed Neural Network (PINN) Laboratory
 
-Aplikasi desktop PySide6 untuk mengolah sinyal sensor gas, menjalankan eksperimen PINN, dan meninjau grafik serta tabel hasil.
+Proyek ini dibuat untuk memenuhi tugas Evaluasi Akhir Semester (EAS) Sistem Pengolahan Sinyal (SPS) Semester Ganjil 2026/2027.
 
-## Hasil eksperimen
+Identitas Kelompok
 
-| Run | Unduh dari `exports/` | Isi ZIP |
-| --- | --- | --- |
-| Full CO | [RUN_FULL_CO_RESULTS.zip](exports/RUN_FULL_CO_RESULTS.zip) | Empat berkas JSON utama, grafik, tabel, dan aset laporan |
-| Quick CO | [RUN_QUICK_CO_RESULTS.zip](exports/RUN_QUICK_CO_RESULTS.zip) | Pratinjau dengan keluaran Bagian 1 dan 4 |
+Kelompok 10 — Kelas 3C
 
-Hasil Full CO juga bisa ditinjau langsung di GitHub lewat [ringkasan JSON](runs/RUN_FULL_CO/final_summary.json), [grafik prediksi konsentrasi](runs/RUN_FULL_CO/report_assets/figures/fig07_concentration.png), dan [tabel R²](runs/RUN_FULL_CO/report_assets/tables/tab02_r2.csv). Keberadaan berkas hasil membantu pemeriksaan, sementara validasi ilmiah tetap mengikuti [dokumen tugas](docs/EAS_SPS_PINN_2026_2027.pdf).
+Nama Anggota| NRP
+Wisnu Istiawan| 2042251021
+Muhammad Rifky Assyabani Asri| 2042251011
+Kenya Yuriska Haryono Putri| 2042251077
 
-## Menjalankan di Windows
+Departemen Teknik Instrumentasi
+Fakultas Vokasi
+Institut Teknologi Sepuluh Nopember (ITS)
 
-1. Pasang Python 3.10 atau lebih baru (64-bit) serta [Git LFS](https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage).
-2. Jalankan `git lfs install`, lalu clone repositori. Kalau sudah terlanjur clone, jalankan `git lfs pull` dari folder proyek untuk mengambil arsip di [`data_archives/`](data_archives/), cache numerik, dan arsip run yang disimpan dengan LFS.
-3. Jalankan [`START_EAS_PINN.bat`](START_EAS_PINN.bat) setelah tiga ZIP dataset tersedia. Pada penggunaan pertama, launcher menyiapkan lingkungan Python dan memasang dependensi.
-4. Buka **Ringkasan → Lokasi hasil → Pilih folder** bila ingin menyimpan eksperimen baru di folder lain. Pilih mode **Quick** dan klik **Periksa dataset** untuk memulai.
+Deskripsi Proyek
 
-Di dalam folder yang di pilih, `runs/<runid>/` memuat hasil eksperimen, `exports/` memuat ZIP, dan `history/` memuat arsip hasil dari percobaan sebelumnya. Aplikasi mengingat pilihan folder di komputer masing-masing.
+EAS SPS PINN Laboratory merupakan aplikasi desktop berbasis Python, PyTorch, dan PySide6 yang dikembangkan untuk mengintegrasikan pengolahan sinyal digital, identifikasi sistem dinamik, serta estimasi konsentrasi gas menggunakan pendekatan Physics-Informed Neural Network (PINN).
 
-## Sumber dataset
 
-Tiga arsip asli berasal dari UCI Machine Learning Repository dengan lisensi [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-- [UCI 322](https://archive.ics.uci.edu/dataset/322/gas%2Bsensor%2Barray%2Bunder%2Bdynamic%2Bgas%2Bmixtures), Jordi Fonollosa.
-- [UCI 308](https://archive.ics.uci.edu/dataset/308/gas%2Bsensor%2Barray%2Bunder%2Bflow%2Bmodulation), Andrey Ziyatdinov dan Jordi Fonollosa.
-- [UCI 270](https://archive.ics.uci.edu/dataset/270/gas%2Bsensor%2Barray%2Bdrift%2Bdataset%2Bat%2Bdifferent%2Bconcentrations), Alexander Vergara.
+Dataset
 
-## Isi repositori
+Dataset| Deskripsi| Penggunaan
+UCI 322| Gas Sensor Array Under Dynamic Gas Mixtures| Bagian 1, 2, dan 3
+UCI 308| Gas Sensor Array Under Flow Modulation| Bagian 1 dan 4
+UCI 270| Gas Sensor Array Drift at Different Concentrations| Bagian Bonus
 
-- [`eas_app/`](eas_app/) berisi aplikasi desktop, pengolahan sinyal, dan eksperimen PINN.
-- [`docs/`](docs/) memuat dokumen tugas, dan [`report_template/`](report_template/) memuat templat LaTeX.
-- [`tests/`](tests/) berisi uji DSP dan model fisika.
-- [`examples/`](examples/) memuat contoh hasil Quick dan penjelasannya.
-- [`runs/`](runs/) memuat keluaran setiap run, dan [`history/`](history/) memuat arsip percobaan lama.
+Seluruh dataset bersumber dari UCI Machine Learning Repository.
 
-Lihat [panduan proyek](README_PANDUAN.md) untuk perintah CLI, mode Full, dan pemecahan masalah.
+Tahapan Pengerjaan EAS
+
+Bagian| Metode| Bobot
+Bagian 1| Prapemrosesan dan Analisis Sinyal Digital| 20%
+Bagian 2| P1 — Identifikasi Sistem dengan Simulasi Terdiferensiasi| 25%
+Bagian 3| P2 — Inverse PINN untuk Estimasi Konsentrasi Gas| 30%
+Bagian 4| P3 — Continuous-time PINN dengan Autograd| 25%
+Bonus| Analisis Sensor Drift| +10 poin
+
+Teknologi yang Digunakan
+
+- Python
+- PyTorch
+- PySide6 (Qt)
+- NumPy
+- Pandas
+- Matplotlib
+- SciPy sebagai pembanding dan verifikasi
+- LaTeX untuk penyusunan laporan
+
+Cara Menjalankan Aplikasi
+
+1. Unduh atau clone repository.
+2. Masukkan ketiga ZIP dataset ke folder "data_archives".
+3. Jalankan "START_EAS_PINN.bat".
+4. Tentukan Run ID dan pilih mode Quick atau Full.
+5. Jalankan Data Manager.
+6. Jalankan Bagian 1 hingga Bagian 4 secara berurutan.
+7. Jalankan Bagian Bonus apabila diperlukan.
+8. Pilih Results & Export untuk menyimpan seluruh hasil eksperimen.
+
+Mode Quick digunakan untuk pengujian awal, sedangkan mode Full digunakan untuk menjalankan konfigurasi eksperimen lengkap.
+
+Output Eksperimen
+
+Hasil pengolahan dan pelatihan disimpan secara otomatis, meliputi:
+
+- "part1_metrics.json"
+- "part2_metrics.json"
+- "part3_results.json"
+- "part4_results.json"
+- "bonus_results.json"
+- Grafik hasil eksperimen dalam format PNG dan PDF.
+- Tabel hasil evaluasi dalam format CSV.
+- Checkpoint model PyTorch.
+- Laporan hasil eksperimen.
+
+Catatan
+
+Proyek ini dikembangkan untuk kepentingan akademik dalam memenuhi tugas Evaluasi Akhir Semester Sistem Pengolahan Sinyal. Hasil eksperimen, termasuk keterbatasan validasi frekuensi, pemodelan sensor, dan pendekatan eksploratif pada analisis drift, didokumentasikan sebagai bagian dari evaluasi penelitian.
+
+---
+
+Kelompok 10 | Teknik Instrumentasi 3C | Fakultas Vokasi | Institut Teknologi Sepuluh Nopember | 2026/2027
