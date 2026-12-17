@@ -18,7 +18,7 @@ Hasil Full CO juga bisa ditinjau langsung di GitHub lewat [ringkasan JSON](runs/
 3. Jalankan [`START_EAS_PINN.bat`](START_EAS_PINN.bat) setelah tiga ZIP dataset tersedia. Pada penggunaan pertama, launcher menyiapkan lingkungan Python dan memasang dependensi.
 4. Buka **Ringkasan → Lokasi hasil → Pilih folder** bila ingin menyimpan eksperimen baru di folder lain. Pilih mode **Quick** dan klik **Periksa dataset** untuk memulai.
 
-Di dalam folder pilihanmu, `runs/<runid>/` memuat hasil eksperimen, `exports/` memuat ZIP, dan `history/` memuat arsip hasil dari percobaan sebelumnya. Aplikasi mengingat pilihan folder di komputer masing-masing.
+Di dalam folder yang di pilih, `runs/<runid>/` memuat hasil eksperimen, `exports/` memuat ZIP, dan `history/` memuat arsip hasil dari percobaan sebelumnya. Aplikasi mengingat pilihan folder di komputer masing-masing.
 
 ## Sumber dataset
 
