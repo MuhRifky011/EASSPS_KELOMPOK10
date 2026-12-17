@@ -1,0 +1,5 @@
+{
+  "metric": "RMSE normalized by per-gas concentration scale",
+  "figure": "part3_rmse_heatmap.png",
+  "prediction_plot": "part3_true_vs_predicted.png"
+}

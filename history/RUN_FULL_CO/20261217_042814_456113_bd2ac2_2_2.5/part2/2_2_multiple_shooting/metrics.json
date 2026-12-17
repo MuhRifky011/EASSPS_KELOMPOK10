@@ -1,0 +1,37 @@
+{
+  "train_experiment": {
+    "train_interval_s": [
+      1200,
+      24000.0
+    ],
+    "test_interval_s": [
+      24000.0,
+      42087.0
+    ],
+    "mode": "full",
+    "epochs_main": 320,
+    "free_run_reset_s": 1000,
+    "W_main_s": 32
+  },
+  "channels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "excluded_channels": [
+    2
+  ]
+}

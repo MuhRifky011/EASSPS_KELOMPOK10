@@ -1,0 +1,1 @@
+PSD Welch tiga kanal sebelum desimasi; garis putus-putus: Nyquist akhir 1 Hz.

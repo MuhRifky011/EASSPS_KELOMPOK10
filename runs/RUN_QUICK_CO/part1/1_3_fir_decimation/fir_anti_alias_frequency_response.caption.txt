@@ -1,0 +1,1 @@
+Dua tahap FIR Hamming: cutoff 4 Hz dan 0.4 Hz, setiap tahap 121 tap.

@@ -1,0 +1,95 @@
+{
+  "comparisons": {
+    "1": {
+      "1_0.001": {
+        "rmse_difference_vs_data_only_ppm": [
+          0.13541412353515625,
+          0.015072743097940933
+        ],
+        "negative_means_physics_helped": true
+      },
+      "1_0.01": {
+        "rmse_difference_vs_data_only_ppm": [
+          2.56170654296875,
+          0.02195962270100882
+        ],
+        "negative_means_physics_helped": true
+      },
+      "1_0.1": {
+        "rmse_difference_vs_data_only_ppm": [
+          17.23731231689453,
+          0.9011041323343911
+        ],
+        "negative_means_physics_helped": true
+      },
+      "1_1": {
+        "rmse_difference_vs_data_only_ppm": [
+          18.358436584472656,
+          0.8936900297800698
+        ],
+        "negative_means_physics_helped": true
+      }
+    },
+    "0.1": {
+      "0.1_0.001": {
+        "rmse_difference_vs_data_only_ppm": [
+          -0.6584370930989536,
+          -0.08263556162516306
+        ],
+        "negative_means_physics_helped": true
+      },
+      "0.1_0.01": {
+        "rmse_difference_vs_data_only_ppm": [
+          -0.3341420491536411,
+          -0.6984557310740156
+        ],
+        "negative_means_physics_helped": true
+      },
+      "0.1_0.1": {
+        "rmse_difference_vs_data_only_ppm": [
+          -2.2687301635742188,
+          -0.9659243424733477
+        ],
+        "negative_means_physics_helped": true
+      },
+      "0.1_1": {
+        "rmse_difference_vs_data_only_ppm": [
+          1.2870407104492188,
+          -0.82740577061971
+        ],
+        "negative_means_physics_helped": true
+      }
+    },
+    "0.03": {
+      "0.03_0.001": {
+        "rmse_difference_vs_data_only_ppm": [
+          -18.479029337565095,
+          -0.5954523086547852
+        ],
+        "negative_means_physics_helped": true
+      },
+      "0.03_0.01": {
+        "rmse_difference_vs_data_only_ppm": [
+          -41.83272043863931,
+          -1.8815629482269287
+        ],
+        "negative_means_physics_helped": true
+      },
+      "0.03_0.1": {
+        "rmse_difference_vs_data_only_ppm": [
+          -50.35318501790364,
+          -1.9621674219767256
+        ],
+        "negative_means_physics_helped": true
+      },
+      "0.03_1": {
+        "rmse_difference_vs_data_only_ppm": [
+          -41.951619466145814,
+          -2.156398455301921
+        ],
+        "negative_means_physics_helped": true
+      }
+    }
+  },
+  "warning": "Numerical comparisons do not establish causal mechanism. Discuss model error from Part 2 and label scarcity."
+}

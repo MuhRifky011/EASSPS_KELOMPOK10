@@ -1,0 +1,26 @@
+{
+  "figures": [
+    "report_assets\\figures\\1_3_fir_decimation_fir_anti_alias_frequency_response.pdf",
+    "report_assets\\figures\\1_3_fir_decimation_fir_anti_alias_frequency_response.png",
+    "report_assets\\figures\\1_4_sg_derivative_sg_derivative_comparison.pdf",
+    "report_assets\\figures\\1_4_sg_derivative_sg_derivative_comparison.png",
+    "report_assets\\figures\\part4_part4_exp101_frequency_validation.pdf",
+    "report_assets\\figures\\part4_part4_exp101_frequency_validation.png",
+    "report_assets\\figures\\part4_part4_exp101_latent_and_fit.pdf",
+    "report_assets\\figures\\part4_part4_exp101_latent_and_fit.png",
+    "report_assets\\figures\\part4_part4_input_5hz.pdf",
+    "report_assets\\figures\\part4_part4_input_5hz.png",
+    "report_assets\\figures\\4_1_anti_alias_5hz_part4_input_5hz.pdf",
+    "report_assets\\figures\\4_1_anti_alias_5hz_part4_input_5hz.png",
+    "report_assets\\figures\\4_2_autograd_model_part4_exp101_latent_and_fit.pdf",
+    "report_assets\\figures\\4_2_autograd_model_part4_exp101_latent_and_fit.png",
+    "report_assets\\figures\\4_4_latent_signal_part4_exp101_latent_and_fit.pdf",
+    "report_assets\\figures\\4_4_latent_signal_part4_exp101_latent_and_fit.png",
+    "report_assets\\figures\\4_5_frequency_validation_part4_exp101_frequency_validation.pdf",
+    "report_assets\\figures\\4_5_frequency_validation_part4_exp101_frequency_validation.png"
+  ],
+  "tables": [
+    "report_assets\\tables\\part4_part4_tau_stability.csv",
+    "report_assets\\tables\\4_6_three_classes_stability_part4_tau_stability.csv"
+  ]
+}

@@ -1,0 +1,4 @@
+/data_archives/*.zip filter=lfs diff=lfs merge=lfs -text
+/runs/**/*.zip filter=lfs diff=lfs merge=lfs -text
+/history/**/*.zip filter=lfs diff=lfs merge=lfs -text
+*.npz filter=lfs diff=lfs merge=lfs -text

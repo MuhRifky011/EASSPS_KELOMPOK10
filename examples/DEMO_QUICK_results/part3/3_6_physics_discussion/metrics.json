@@ -1,0 +1,32 @@
+{
+  "comparisons": {
+    "1": {
+      "1_0.01": {
+        "rmse_difference_vs_data_only_ppm": [
+          3.8927001953125,
+          0.1958446502685547
+        ],
+        "negative_means_physics_helped": true
+      }
+    },
+    "0.1": {
+      "0.1_0.01": {
+        "rmse_difference_vs_data_only_ppm": [
+          -30.994659423828125,
+          -0.881840705871582
+        ],
+        "negative_means_physics_helped": true
+      }
+    },
+    "0.03": {
+      "0.03_0.01": {
+        "rmse_difference_vs_data_only_ppm": [
+          -30.994659423828125,
+          -0.881840705871582
+        ],
+        "negative_means_physics_helped": true
+      }
+    }
+  },
+  "warning": "Numerical comparisons do not establish causal mechanism. Discuss model error from Part 2 and label scarcity."
+}

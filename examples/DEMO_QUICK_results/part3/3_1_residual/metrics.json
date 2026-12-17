@@ -1,0 +1,7 @@
+{
+  "method": "InverseNet: multi-sensor windows, physics residual Eq5",
+  "physics_parameters": "../part2/mox_parameters.pt",
+  "loss": "L_data + lambda * mean((residual/sigma_train)^2)",
+  "test_residual_regularization": false,
+  "label_blocks_s": 200
+}

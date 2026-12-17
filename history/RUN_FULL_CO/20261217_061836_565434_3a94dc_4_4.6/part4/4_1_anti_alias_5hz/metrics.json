@@ -1,0 +1,19 @@
+{
+  "samples": [
+    101,
+    103,
+    104
+  ],
+  "fs_hz": 5,
+  "length_each": 1500,
+  "labels": [
+    "eth-0.1",
+    "ace-0.3",
+    "ace-0.3-eth-0.1"
+  ],
+  "anti_alias_filter": {
+    "cutoff_hz": 2.0,
+    "taps": 121
+  },
+  "preview": false
+}

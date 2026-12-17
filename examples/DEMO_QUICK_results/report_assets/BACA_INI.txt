@@ -1,0 +1,1 @@
+Upload entire report_assets folder content (main.tex, report_figures.tex, report_tables.tex, figures/) to Overleaf. The LaTeX file is a template: fill text, verify all numerical results, comply with IEEE two-column 12-page limit. Do NOT present QUICK-mode outputs as final.

@@ -1,0 +1,17 @@
+{
+  "models": {
+    "eth-0.1_exp101": {
+      "exp": 101,
+      "iterations": 350
+    },
+    "ace-0.3_exp103": {
+      "exp": 103,
+      "iterations": 350
+    },
+    "ace-0.3-eth-0.1_exp104": {
+      "exp": 104,
+      "iterations": 350
+    }
+  },
+  "residual": "tau_i * torch.autograd.grad(y_i, t) - (K_i u - y_i)"
+}

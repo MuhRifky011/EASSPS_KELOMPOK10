@@ -1,0 +1,46 @@
+% EAS Sistem Pengolahan Sinyal - IEEE dua kolom
+% Upload files from runs/RUN_.../report_assets alongside this main.tex in Overleaf.
+% Generated numerical outputs must be from FULL mode and reproduced by submitted code.
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[indonesian,english]{babel}
+\usepackage{graphicx,amsmath,amssymb,booktabs,siunitx}
+\usepackage{url}
+\graphicspath{{figures/}}
+\title{Physics-Informed Neural Network pada Sinyal Larik Sensor Gas: Identifikasi Sistem, Estimasi Konsentrasi, dan Validasi Frekuensi}
+\author{\IEEEauthorblockN{Nama Anggota 1, Nama Anggota 2, Nama Anggota 3}
+\IEEEauthorblockA{Departemen Teknik Instrumentasi, Fakultas Vokasi, Institut Teknologi Sepuluh Nopember}}
+\begin{document}
+\maketitle
+\begin{abstract}
+% TULIS SETELAH EKSPERIMEN FULL SELESAI. Jangan membuat nilai RMSE/R2 fiktif.
+Tuliskan ringkasan dataset, metode preprocessing, model fisika, konfigurasi PINN, dan metrik hasil eksperimen yang direproduksi dari kode.
+\end{abstract}
+\begin{IEEEkeywords}
+Electronic Nose, PINN, MOX, signal processing, system identification
+\end{IEEEkeywords}
+\section{Pendahuluan}
+Motivasi respons lambat sensor MOX pada campuran gas. Sitasi wajib UCI 322, UCI 308, dan UCI 270 (bila bonus dikerjakan).
+\section{Data dan Prapemrosesan}
+Deskripsikan waktu cuplik, jumlah kanal, audit duplikasi timestamp, kanal rusak, serta desain dan validasi FIR/desimasi.
+\section{Model Fisika}
+Model chamber dengan $\tau_c=V/Q=12\,\mathrm{s}$ serta dinamika sensor orde satu dengan hukum pangkat logaritmik.
+\section{Metode PINN}
+Jelaskan loss data dan fisika, pemisahan train/validasi/test, blok label $200$ s, grid $3\times5\times3$ dan PINN autograd waktu-kontinu.
+\section{Hasil}
+\IfFileExists{report_figures.tex}{\input{report_figures.tex}}{\textit{Report figures are generated after the pipeline runs.}}
+\IfFileExists{report_tables.tex}{\input{report_tables.tex}}{\textit{Report tables are generated from actual CSV outputs.}}
+\section{Diskusi dan Keterbatasan}
+Bahas kapan fisika membantu/merugikan, pengaruh drift, model yang tidak lengkap, identifiabilitas $u(t)$ dan $\tau_i$, sensitivitas frekuensi.
+\section{Kesimpulan}
+Ringkaskan hasil berdasarkan metrik asli, bukan perkiraan.
+\section*{Pernyataan Penggunaan AI}
+Jelaskan alat AI yang digunakan dan kontribusi spesifiknya sesuai PDF EAS; seluruh penulis harus dapat menjelaskan dan mereproduksi hasil.
+\begin{thebibliography}{9}
+\bibitem{uci322} UCI Machine Learning Repository, Gas Sensor Array Under Dynamic Gas Mixtures, doi:10.24432/C5WP4C.
+\bibitem{uci308} UCI Machine Learning Repository, Gas Sensor Array Under Flow Modulation, doi:10.24432/C5BG7G.
+\bibitem{uci270} UCI Machine Learning Repository, Gas Sensor Array Drift at Different Concentrations, doi:10.24432/C5MK6M.
+\bibitem{raissi} M. Raissi, P. Perdikaris, and G. Karniadakis, ``Physics-informed neural networks,'' Journal of Computational Physics, 378, 2019.
+\end{thebibliography}
+\end{document}

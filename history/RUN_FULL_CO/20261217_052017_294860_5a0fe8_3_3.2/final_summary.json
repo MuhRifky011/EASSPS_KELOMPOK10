@@ -1,0 +1,92 @@
+{
+  "mode": "full",
+  "gas": "CO",
+  "json_outputs": {
+    "part1_metrics.json": true,
+    "part2_metrics.json": true,
+    "part3_results.json": true,
+    "part4_results.json": false
+  },
+  "figures": [
+    "report_assets\\figures\\1_1_uniform_grid_grid_uniform_100hz.pdf",
+    "report_assets\\figures\\1_1_uniform_grid_grid_uniform_100hz.png",
+    "report_assets\\figures\\1_2_welch_psd_psd_100hz.pdf",
+    "report_assets\\figures\\1_2_welch_psd_psd_100hz.png",
+    "report_assets\\figures\\1_3_fir_decimation_fir_anti_alias_frequency_response.pdf",
+    "report_assets\\figures\\1_3_fir_decimation_fir_anti_alias_frequency_response.png",
+    "report_assets\\figures\\1_4_sg_derivative_sg_derivative_comparison.pdf",
+    "report_assets\\figures\\1_4_sg_derivative_sg_derivative_comparison.png",
+    "report_assets\\figures\\1_5_step_response_step_response_example.pdf",
+    "report_assets\\figures\\1_5_step_response_step_response_example.png",
+    "report_assets\\figures\\1_6_uci308_spectrum_uci308_low_high_components.pdf",
+    "report_assets\\figures\\1_6_uci308_spectrum_uci308_low_high_components.png",
+    "report_assets\\figures\\1_6_uci308_spectrum_uci308_spectrum.pdf",
+    "report_assets\\figures\\1_6_uci308_spectrum_uci308_spectrum.png",
+    "report_assets\\figures\\part2_part2_measured_vs_simulated.pdf",
+    "report_assets\\figures\\part2_part2_measured_vs_simulated.png",
+    "report_assets\\figures\\2_5_model_vs_measured_part2_measured_vs_simulated.pdf",
+    "report_assets\\figures\\2_5_model_vs_measured_part2_measured_vs_simulated.png",
+    "report_assets\\figures\\part3_part3_rmse_heatmap.pdf",
+    "report_assets\\figures\\part3_part3_rmse_heatmap.png",
+    "report_assets\\figures\\part3_part3_true_vs_predicted.pdf",
+    "report_assets\\figures\\part3_part3_true_vs_predicted.png",
+    "report_assets\\figures\\3_5_heatmap_prediction_part3_rmse_heatmap.pdf",
+    "report_assets\\figures\\3_5_heatmap_prediction_part3_rmse_heatmap.png",
+    "report_assets\\figures\\3_5_heatmap_prediction_part3_true_vs_predicted.pdf",
+    "report_assets\\figures\\3_5_heatmap_prediction_part3_true_vs_predicted.png"
+  ],
+  "tables": [
+    "report_assets\\tables\\1_2_welch_psd_power_99_percent.csv",
+    "report_assets\\tables\\1_5_step_response_tau_delay_per_sensor.csv",
+    "report_assets\\tables\\1_6_uci308_spectrum_uci308_13cycles_alf_ahf.csv",
+    "report_assets\\tables\\part2_sensor_parameters_and_r2.csv",
+    "report_assets\\tables\\2_2_multiple_shooting_sensor_parameters_and_r2.csv",
+    "report_assets\\tables\\2_3_r2_metrics_sensor_parameters_and_r2.csv",
+    "report_assets\\tables\\part3_label_lambda_grid.csv",
+    "report_assets\\tables\\part3_prediction_1200s.csv",
+    "report_assets\\tables\\3_2_training_grid_label_lambda_grid.csv",
+    "report_assets\\tables\\3_4_test_metrics_label_lambda_grid.csv",
+    "report_assets\\tables\\3_5_heatmap_prediction_prediction_1200s.csv"
+  ],
+  "report_assets": {
+    "selected_figures": [
+      "fig01_psd_100hz",
+      "fig02_fir_anti_alias",
+      "fig03_step_response",
+      "fig04_uci308_spectrum",
+      "fig05_model_vs_data",
+      "fig06_rmse_heatmap",
+      "fig07_concentration"
+    ],
+    "selected_tables": [
+      "tab01_tau_delay",
+      "tab02_r2",
+      "tab03_grid"
+    ],
+    "latex_main": "report_assets\\main.tex"
+  },
+  "completed_steps": [
+    "audit/datasets",
+    "part1/1_1_uniform_grid",
+    "part1/1_2_welch_psd",
+    "part1/1_3_fir_decimation",
+    "part1/1_4_sg_derivative",
+    "part1/1_5_step_response",
+    "part1/1_6_uci308_spectrum",
+    "part2/2_1_to_2_5",
+    "part2/2.1",
+    "part2/2.2",
+    "part2/2.3",
+    "part2/2.4",
+    "part2/2.5",
+    "part3/3_1_to_3_6",
+    "part3/3.1",
+    "part3/3.2",
+    "part3/3.3",
+    "part3/3.4",
+    "part3/3.5",
+    "part3/3.6"
+  ],
+  "ready_for_submission": false,
+  "warning": "Presence does NOT imply the scientific requirements have all passed validation."
+}

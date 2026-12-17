@@ -1,0 +1,59 @@
+{
+  "project": "EAS SPS PINN 2026/2027",
+  "mode": "full",
+  "gas": "CO",
+  "seed": 2026,
+  "records": {
+    "audit/datasets": {
+      "completed_utc": "2026-12-16T20:32:16.382149+00:00",
+      "files": [
+        "dataset_audit.json"
+      ],
+      "notes": "",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part1/1_1_uniform_grid": {
+      "completed_utc": "2026-12-16T20:33:36.568383+00:00",
+      "files": [
+        "part1\\1_1_uniform_grid\\grid_uniform_100hz.png",
+        "part1\\1_1_uniform_grid\\metrics.json"
+      ],
+      "notes": "",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part1/1_2_welch_psd": {
+      "completed_utc": "2026-12-16T20:34:33.869577+00:00",
+      "files": [
+        "part1\\1_2_welch_psd\\psd_100hz.png",
+        "part1\\1_2_welch_psd\\power_99_percent.csv",
+        "part1\\1_2_welch_psd\\metrics.json"
+      ],
+      "notes": "",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part1/1_3_fir_decimation": {
+      "completed_utc": "2026-12-16T20:35:12.479520+00:00",
+      "files": [
+        "part1\\1_3_fir_decimation\\fir_anti_alias_frequency_response.png",
+        "part1\\1_3_fir_decimation\\metrics.json"
+      ],
+      "notes": "",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part1/1_4_sg_derivative": {
+      "completed_utc": "2026-12-16T20:35:17.800677+00:00",
+      "files": [
+        "part1\\1_4_sg_derivative\\sg_derivative_comparison.png",
+        "part1\\1_4_sg_derivative\\metrics.json"
+      ],
+      "notes": "",
+      "mode": "full",
+      "status": "completed"
+    }
+  },
+  "notice": "quick mode is a PREVIEW; full mode is required for assessment."
+}

@@ -1,0 +1,36 @@
+{
+  "1_3_fir_decimation": {
+    "fs_initial_hz": 100,
+    "fs_after_stage1_hz": 10,
+    "fs_final_hz": 1,
+    "fir_stage1": {
+      "taps": 121,
+      "cutoff_hz": 4.0
+    },
+    "fir_stage2": {
+      "taps": 121,
+      "cutoff_hz": 0.4
+    },
+    "max_error_vs_scipy_decimate": 135.15485585194688,
+    "verification_note": "SciPy decimate uses a DIFFERENT prototype filter, hence max error is not expected to be zero.",
+    "cache_rows": 3401,
+    "cache_path": "cache/uci322_1hz.npz",
+    "mode": "quick"
+  },
+  "1_4_sg_derivative": {
+    "sampling_hz": 1.0,
+    "channel": 1,
+    "results": {
+      "window_11": {
+        "derivative_std": 17.568500652417747,
+        "difference_std": 18.06242971413527,
+        "roughness_ratio": 0.9726543400010046
+      },
+      "window_31": {
+        "derivative_std": 16.793550540285583,
+        "difference_std": 18.06242971413527,
+        "roughness_ratio": 0.9297503606141306
+      }
+    }
+  }
+}

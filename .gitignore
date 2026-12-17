@@ -1,0 +1,14 @@
+# Lingkungan Python dan cache
+/.venv/
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+
+# Keluaran build lokal
+/build/
+/dist/
+/EAS_SPS_PINN.spec
+
+# Metadata folder dari sistem operasi
+Thumbs.db
+.DS_Store

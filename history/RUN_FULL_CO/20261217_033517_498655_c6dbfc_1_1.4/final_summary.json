@@ -1,0 +1,37 @@
+{
+  "mode": "full",
+  "gas": "CO",
+  "json_outputs": {
+    "part1_metrics.json": true,
+    "part2_metrics.json": false,
+    "part3_results.json": false,
+    "part4_results.json": false
+  },
+  "figures": [
+    "report_assets\\figures\\1_1_uniform_grid_grid_uniform_100hz.pdf",
+    "report_assets\\figures\\1_1_uniform_grid_grid_uniform_100hz.png",
+    "report_assets\\figures\\1_2_welch_psd_psd_100hz.pdf",
+    "report_assets\\figures\\1_2_welch_psd_psd_100hz.png",
+    "report_assets\\figures\\1_3_fir_decimation_fir_anti_alias_frequency_response.pdf",
+    "report_assets\\figures\\1_3_fir_decimation_fir_anti_alias_frequency_response.png"
+  ],
+  "tables": [
+    "report_assets\\tables\\1_2_welch_psd_power_99_percent.csv"
+  ],
+  "report_assets": {
+    "selected_figures": [
+      "fig01_psd_100hz",
+      "fig02_fir_anti_alias"
+    ],
+    "selected_tables": [],
+    "latex_main": "report_assets\\main.tex"
+  },
+  "completed_steps": [
+    "audit/datasets",
+    "part1/1_1_uniform_grid",
+    "part1/1_2_welch_psd",
+    "part1/1_3_fir_decimation"
+  ],
+  "ready_for_submission": false,
+  "warning": "Presence does NOT imply the scientific requirements have all passed validation."
+}

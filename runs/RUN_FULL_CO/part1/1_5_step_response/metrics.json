@@ -1,0 +1,146 @@
+{
+  "channels": [
+    {
+      "channel": 1,
+      "n_events": 185,
+      "tau_up_median_s": 30.0,
+      "tau_down_median_s": 90.0,
+      "delay_median_s": 20.0,
+      "cross_corr_lag_s": 47.0,
+      "cross_corr_peak": 0.8335175935846048
+    },
+    {
+      "channel": 2,
+      "excluded_faulty": true
+    },
+    {
+      "channel": 3,
+      "n_events": 185,
+      "tau_up_median_s": 6.0,
+      "tau_down_median_s": 25.0,
+      "delay_median_s": 15.0,
+      "cross_corr_lag_s": 25.0,
+      "cross_corr_peak": 0.34491176003700874
+    },
+    {
+      "channel": 4,
+      "n_events": 185,
+      "tau_up_median_s": 6.0,
+      "tau_down_median_s": 30.0,
+      "delay_median_s": 15.0,
+      "cross_corr_lag_s": 26.0,
+      "cross_corr_peak": 0.38167270383289825
+    },
+    {
+      "channel": 5,
+      "n_events": 185,
+      "tau_up_median_s": 6.0,
+      "tau_down_median_s": 20.0,
+      "delay_median_s": 15.0,
+      "cross_corr_lag_s": 21.0,
+      "cross_corr_peak": 0.5957954356510985
+    },
+    {
+      "channel": 6,
+      "n_events": 185,
+      "tau_up_median_s": 6.0,
+      "tau_down_median_s": 20.0,
+      "delay_median_s": 15.0,
+      "cross_corr_lag_s": 21.0,
+      "cross_corr_peak": 0.6148042236161287
+    },
+    {
+      "channel": 7,
+      "n_events": 185,
+      "tau_up_median_s": 6.0,
+      "tau_down_median_s": 30.0,
+      "delay_median_s": 15.0,
+      "cross_corr_lag_s": 22.0,
+      "cross_corr_peak": 0.3622614060689551
+    },
+    {
+      "channel": 8,
+      "n_events": 185,
+      "tau_up_median_s": 6.0,
+      "tau_down_median_s": 20.0,
+      "delay_median_s": 15.0,
+      "cross_corr_lag_s": 21.0,
+      "cross_corr_peak": 0.36565021798176817
+    },
+    {
+      "channel": 9,
+      "n_events": 185,
+      "tau_up_median_s": 30.0,
+      "tau_down_median_s": 90.0,
+      "delay_median_s": 20.0,
+      "cross_corr_lag_s": 49.0,
+      "cross_corr_peak": 0.449713738768588
+    },
+    {
+      "channel": 10,
+      "n_events": 185,
+      "tau_up_median_s": 30.0,
+      "tau_down_median_s": 90.0,
+      "delay_median_s": 20.0,
+      "cross_corr_lag_s": 51.0,
+      "cross_corr_peak": 0.5302794941283128
+    },
+    {
+      "channel": 11,
+      "n_events": 185,
+      "tau_up_median_s": 10.0,
+      "tau_down_median_s": 20.0,
+      "delay_median_s": 15.0,
+      "cross_corr_lag_s": 27.0,
+      "cross_corr_peak": 0.3357729374390092
+    },
+    {
+      "channel": 12,
+      "n_events": 185,
+      "tau_up_median_s": 10.0,
+      "tau_down_median_s": 20.0,
+      "delay_median_s": 15.0,
+      "cross_corr_lag_s": 26.0,
+      "cross_corr_peak": 0.3923695440012197
+    },
+    {
+      "channel": 13,
+      "n_events": 185,
+      "tau_up_median_s": 6.0,
+      "tau_down_median_s": 20.0,
+      "delay_median_s": 15.0,
+      "cross_corr_lag_s": 23.0,
+      "cross_corr_peak": 0.6219605355336743
+    },
+    {
+      "channel": 14,
+      "n_events": 185,
+      "tau_up_median_s": 6.0,
+      "tau_down_median_s": 30.0,
+      "delay_median_s": 15.0,
+      "cross_corr_lag_s": 23.0,
+      "cross_corr_peak": 0.622925387360927
+    },
+    {
+      "channel": 15,
+      "n_events": 185,
+      "tau_up_median_s": 6.0,
+      "tau_down_median_s": 20.0,
+      "delay_median_s": 15.0,
+      "cross_corr_lag_s": 22.0,
+      "cross_corr_peak": 0.2746880373756176
+    },
+    {
+      "channel": 16,
+      "n_events": 185,
+      "tau_up_median_s": 6.0,
+      "tau_down_median_s": 20.0,
+      "delay_median_s": 15.0,
+      "cross_corr_lag_s": 22.0,
+      "cross_corr_peak": 0.4315262890617964
+    }
+  ],
+  "chamber_tau_theory_s": 12,
+  "method_note": "Discrete delayed 1st-order grid fit; report limitations and cross-correlation signs.",
+  "mode": "full"
+}

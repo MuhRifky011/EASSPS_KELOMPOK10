@@ -1,0 +1,24 @@
+{
+  "timestamp_audit": {
+    "original_rows": 4208261,
+    "uniform_rows": 4208756,
+    "duplicate_timestamps": 122672,
+    "missing_intervals": 123167,
+    "negative_intervals": 0,
+    "median_raw_dt_s": 0.009765625,
+    "nominal_fs_hz": 100.0,
+    "time_begin_s": 0.0,
+    "time_end_s": 42087.55,
+    "gas": "CO",
+    "preview": false,
+    "sensor2_faulty_in_CO": true,
+    "warmup_excluded_from_training_before_s": 1200
+  },
+  "signal_shape": [
+    4208756,
+    16
+  ],
+  "resolution_s": 0.01,
+  "mode": "full",
+  "note": "Full dataset statistics only in full mode."
+}

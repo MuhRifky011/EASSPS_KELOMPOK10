@@ -1,0 +1,6 @@
+{
+  "K1_fixed_to_1": true,
+  "u_nonnegative_softplus": true,
+  "tau_min_s": 1.0,
+  "impact": "Lower bound prevents unphysical zero time constants; nonuniqueness remains."
+}

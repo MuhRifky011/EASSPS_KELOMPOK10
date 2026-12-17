@@ -1,0 +1,336 @@
+{
+  "project": "EAS SPS PINN 2026/2027",
+  "mode": "quick",
+  "gas": "CO",
+  "seed": 2026,
+  "records": {
+    "part1/1_1_uniform_grid": {
+      "completed_utc": "2026-12-16T13:37:02.614736+00:00",
+      "files": [
+        "part1/1_1_uniform_grid/grid_uniform_100hz.png",
+        "part1/1_1_uniform_grid/metrics.json"
+      ],
+      "notes": "",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part1/1_2_welch_psd": {
+      "completed_utc": "2026-12-16T13:37:03.533655+00:00",
+      "files": [
+        "part1/1_2_welch_psd/psd_100hz.png",
+        "part1/1_2_welch_psd/power_99_percent.csv",
+        "part1/1_2_welch_psd/metrics.json"
+      ],
+      "notes": "",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part1/1_3_fir_decimation": {
+      "completed_utc": "2026-12-16T13:37:05.507136+00:00",
+      "files": [
+        "part1/1_3_fir_decimation/fir_anti_alias_frequency_response.png",
+        "part1/1_3_fir_decimation/metrics.json"
+      ],
+      "notes": "",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part1/1_4_sg_derivative": {
+      "completed_utc": "2026-12-16T13:37:05.829472+00:00",
+      "files": [
+        "part1/1_4_sg_derivative/sg_derivative_comparison.png",
+        "part1/1_4_sg_derivative/metrics.json"
+      ],
+      "notes": "",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part1/1_5_step_response": {
+      "completed_utc": "2026-12-16T13:37:06.519059+00:00",
+      "files": [
+        "part1/1_5_step_response/tau_delay_per_sensor.csv",
+        "part1/1_5_step_response/step_response_example.png",
+        "part1/1_5_step_response/metrics.json"
+      ],
+      "notes": "",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part1/1_6_uci308_spectrum": {
+      "completed_utc": "2026-12-16T13:37:10.151212+00:00",
+      "files": [
+        "part1/1_6_uci308_spectrum/uci308_spectrum.png",
+        "part1/1_6_uci308_spectrum/uci308_low_high_components.png",
+        "part1/1_6_uci308_spectrum/uci308_13cycles_alf_ahf.csv",
+        "part1/1_6_uci308_spectrum/metrics.json"
+      ],
+      "notes": "",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part2/2_1_to_2_5": {
+      "completed_utc": "2026-12-16T13:37:18.030579+00:00",
+      "files": [
+        "part2/mox_parameters.pt",
+        "part2/part2_metrics.json",
+        "part2/sensor_parameters_and_r2.csv",
+        "part2/part2_measured_vs_simulated.png"
+      ],
+      "notes": "Quick mode trains on a shortened interval, not a full assessment.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part2/2.1": {
+      "completed_utc": "2026-12-16T13:37:18.033197+00:00",
+      "files": [
+        "part2/2_1_physics_model/metrics.json",
+        "part2/2_1_physics_model/mox_parameters.pt"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part2/2.2": {
+      "completed_utc": "2026-12-16T13:37:18.034272+00:00",
+      "files": [
+        "part2/2_2_multiple_shooting/metrics.json",
+        "part2/2_2_multiple_shooting/sensor_parameters_and_r2.csv"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part2/2.3": {
+      "completed_utc": "2026-12-16T13:37:18.035113+00:00",
+      "files": [
+        "part2/2_3_r2_metrics/metrics.json",
+        "part2/2_3_r2_metrics/sensor_parameters_and_r2.csv"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part2/2.4": {
+      "completed_utc": "2026-12-16T13:37:18.035712+00:00",
+      "files": [
+        "part2/2_4_ablation/metrics.json"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part2/2.5": {
+      "completed_utc": "2026-12-16T13:37:18.038414+00:00",
+      "files": [
+        "part2/2_5_model_vs_measured/metrics.json",
+        "part2/2_5_model_vs_measured/part2_measured_vs_simulated.png",
+        "part2/2_5_model_vs_measured/part2_measured_vs_simulated.pdf"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part3/3_1_to_3_6": {
+      "completed_utc": "2026-12-16T13:37:24.608933+00:00",
+      "files": [
+        "part3/part3_results.json",
+        "part3/label_lambda_grid.csv",
+        "part3/part3_rmse_heatmap.png",
+        "part3/part3_true_vs_predicted.png",
+        "part3/prediction_1200s.csv"
+      ],
+      "notes": "Full grid=45 runs. Quick grid=6 runs, not a graded substitute. Selected plot checkpoint by VAL score only.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part3/3.1": {
+      "completed_utc": "2026-12-16T13:37:24.611665+00:00",
+      "files": [
+        "part3/3_1_residual/metrics.json"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part3/3.2": {
+      "completed_utc": "2026-12-16T13:37:24.612722+00:00",
+      "files": [
+        "part3/3_2_training_grid/metrics.json",
+        "part3/3_2_training_grid/label_lambda_grid.csv"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part3/3.3": {
+      "completed_utc": "2026-12-16T13:37:24.613452+00:00",
+      "files": [
+        "part3/3_3_baselines/metrics.json"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part3/3.4": {
+      "completed_utc": "2026-12-16T13:37:24.614533+00:00",
+      "files": [
+        "part3/3_4_test_metrics/metrics.json",
+        "part3/3_4_test_metrics/label_lambda_grid.csv"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part3/3.5": {
+      "completed_utc": "2026-12-16T13:37:24.617223+00:00",
+      "files": [
+        "part3/3_5_heatmap_prediction/metrics.json",
+        "part3/3_5_heatmap_prediction/part3_rmse_heatmap.png",
+        "part3/3_5_heatmap_prediction/part3_rmse_heatmap.pdf",
+        "part3/3_5_heatmap_prediction/part3_true_vs_predicted.png",
+        "part3/3_5_heatmap_prediction/part3_true_vs_predicted.pdf",
+        "part3/3_5_heatmap_prediction/prediction_1200s.csv"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part3/3.6": {
+      "completed_utc": "2026-12-16T13:37:24.618333+00:00",
+      "files": [
+        "part3/3_6_physics_discussion/metrics.json"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4_2_to_4_6": {
+      "completed_utc": "2026-12-16T13:37:29.162070+00:00",
+      "files": [
+        "part4/part4_exp101_model.pt",
+        "part4/part4_exp101_latent_and_fit.png",
+        "part4/part4_exp101_frequency_validation.png",
+        "part4/part4_tau_stability.csv",
+        "part4/part4_results.json"
+      ],
+      "notes": "Subtasks 4.2–4.6 evaluated together; 3 classes only in FULL mode.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4.2": {
+      "completed_utc": "2026-12-16T13:37:59.426284+00:00",
+      "files": [
+        "part4/4_2_autograd_model/metrics.json",
+        "part4/4_2_autograd_model/part4_exp101_latent_and_fit.png",
+        "part4/4_2_autograd_model/part4_exp101_latent_and_fit.pdf"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4.3": {
+      "completed_utc": "2026-12-16T13:37:59.427451+00:00",
+      "files": [
+        "part4/4_3_constraints/metrics.json"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4.4": {
+      "completed_utc": "2026-12-16T13:37:59.428745+00:00",
+      "files": [
+        "part4/4_4_latent_signal/metrics.json",
+        "part4/4_4_latent_signal/part4_exp101_latent_and_fit.png",
+        "part4/4_4_latent_signal/part4_exp101_latent_and_fit.pdf"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4.5": {
+      "completed_utc": "2026-12-16T13:37:59.431037+00:00",
+      "files": [
+        "part4/4_5_frequency_validation/metrics.json",
+        "part4/4_5_frequency_validation/part4_exp101_frequency_validation.png",
+        "part4/4_5_frequency_validation/part4_exp101_frequency_validation.pdf"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4.6": {
+      "completed_utc": "2026-12-16T13:37:59.432633+00:00",
+      "files": [
+        "part4/4_6_three_classes_stability/metrics.json",
+        "part4/4_6_three_classes_stability/part4_tau_stability.csv"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4_1": {
+      "completed_utc": "2026-12-16T13:37:59.420517+00:00",
+      "files": [
+        "part4/part4_input_5hz.png",
+        "part4/part4_preprocessing.json"
+      ],
+      "notes": "",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4.1": {
+      "completed_utc": "2026-12-16T13:37:59.424022+00:00",
+      "files": [
+        "part4/4_1_anti_alias_5hz/metrics.json",
+        "part4/4_1_anti_alias_5hz/part4_input_5hz.png",
+        "part4/4_1_anti_alias_5hz/part4_input_5hz.pdf"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "bonus/B1_to_B3": {
+      "completed_utc": "2026-12-16T13:38:01.280759+00:00",
+      "files": [
+        "bonus/bonus_rmse_per_batch.csv",
+        "bonus/bonus_drift_rmse.png",
+        "bonus/bonus_results.json"
+      ],
+      "notes": "This is exploratory global unlabeled-median shift, NOT the exact per-gas physical decoder δ_s(b) required by the bonus. Class label is assumed known for choosing per-gas regressors; batch3-10 concentrations used ONLY for EVALUATION.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "bonus/B.1": {
+      "completed_utc": "2026-12-16T13:38:01.282543+00:00",
+      "files": [
+        "bonus/B_1_ema_tau/metrics.json"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "bonus/B.2": {
+      "completed_utc": "2026-12-16T13:38:01.283593+00:00",
+      "files": [
+        "bonus/B_2_drift_regression/metrics.json"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "bonus/B.3": {
+      "completed_utc": "2026-12-16T13:38:01.285210+00:00",
+      "files": [
+        "bonus/B_3_batch_rmse/metrics.json",
+        "bonus/B_3_batch_rmse/bonus_rmse_per_batch.csv",
+        "bonus/B_3_batch_rmse/bonus_drift_rmse.png",
+        "bonus/B_3_batch_rmse/bonus_drift_rmse.pdf"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    }
+  },
+  "notice": "quick mode is a PREVIEW; full mode is required for assessment."
+}

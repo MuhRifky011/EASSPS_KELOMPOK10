@@ -1,0 +1,60 @@
+{
+  "mode": "quick",
+  "gas": "CO",
+  "json_outputs": {
+    "part1_metrics.json": true,
+    "part2_metrics.json": false,
+    "part3_results.json": false,
+    "part4_results.json": true
+  },
+  "figures": [
+    "report_assets\\figures\\1_3_fir_decimation_fir_anti_alias_frequency_response.pdf",
+    "report_assets\\figures\\1_3_fir_decimation_fir_anti_alias_frequency_response.png",
+    "report_assets\\figures\\1_4_sg_derivative_sg_derivative_comparison.pdf",
+    "report_assets\\figures\\1_4_sg_derivative_sg_derivative_comparison.png",
+    "report_assets\\figures\\part4_part4_exp101_frequency_validation.pdf",
+    "report_assets\\figures\\part4_part4_exp101_frequency_validation.png",
+    "report_assets\\figures\\part4_part4_exp101_latent_and_fit.pdf",
+    "report_assets\\figures\\part4_part4_exp101_latent_and_fit.png",
+    "report_assets\\figures\\part4_part4_input_5hz.pdf",
+    "report_assets\\figures\\part4_part4_input_5hz.png",
+    "report_assets\\figures\\4_1_anti_alias_5hz_part4_input_5hz.pdf",
+    "report_assets\\figures\\4_1_anti_alias_5hz_part4_input_5hz.png",
+    "report_assets\\figures\\4_2_autograd_model_part4_exp101_latent_and_fit.pdf",
+    "report_assets\\figures\\4_2_autograd_model_part4_exp101_latent_and_fit.png",
+    "report_assets\\figures\\4_4_latent_signal_part4_exp101_latent_and_fit.pdf",
+    "report_assets\\figures\\4_4_latent_signal_part4_exp101_latent_and_fit.png",
+    "report_assets\\figures\\4_5_frequency_validation_part4_exp101_frequency_validation.pdf",
+    "report_assets\\figures\\4_5_frequency_validation_part4_exp101_frequency_validation.png"
+  ],
+  "tables": [
+    "report_assets\\tables\\part4_part4_tau_stability.csv",
+    "report_assets\\tables\\4_6_three_classes_stability_part4_tau_stability.csv"
+  ],
+  "report_assets": {
+    "selected_figures": [
+      "fig02_fir_anti_alias",
+      "fig08_latent_input",
+      "fig09_frequency_check"
+    ],
+    "selected_tables": [
+      "tab04_tau_stability"
+    ],
+    "latex_main": "report_assets\\main.tex"
+  },
+  "completed_steps": [
+    "part1/1_3_fir_decimation",
+    "part1/1_4_sg_derivative",
+    "audit/datasets",
+    "part4/4_1",
+    "part4/4_2_to_4_6",
+    "part4/4.1",
+    "part4/4.2",
+    "part4/4.3",
+    "part4/4.4",
+    "part4/4.5",
+    "part4/4.6"
+  ],
+  "ready_for_submission": false,
+  "warning": "Presence does NOT imply the scientific requirements have all passed validation."
+}

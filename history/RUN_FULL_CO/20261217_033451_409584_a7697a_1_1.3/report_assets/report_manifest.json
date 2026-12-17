@@ -1,0 +1,11 @@
+{
+  "figures": [
+    "report_assets\\figures\\1_1_uniform_grid_grid_uniform_100hz.pdf",
+    "report_assets\\figures\\1_1_uniform_grid_grid_uniform_100hz.png",
+    "report_assets\\figures\\1_2_welch_psd_psd_100hz.pdf",
+    "report_assets\\figures\\1_2_welch_psd_psd_100hz.png"
+  ],
+  "tables": [
+    "report_assets\\tables\\1_2_welch_psd_power_99_percent.csv"
+  ]
+}

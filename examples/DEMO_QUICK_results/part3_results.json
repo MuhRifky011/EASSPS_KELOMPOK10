@@ -1,0 +1,312 @@
+{
+  "1_0": {
+    "rmse_ppm": [
+      183.0707550048828,
+      4.1364359855651855
+    ],
+    "rmse_std_ppm": [
+      null,
+      null
+    ],
+    "r2": [
+      0.29616260528564453,
+      -1712721362944.0
+    ],
+    "r2_std": [
+      null,
+      null
+    ],
+    "lag_s": [
+      11.0,
+      -100.0
+    ],
+    "seeds": [
+      2026
+    ],
+    "per_seed": [
+      {
+        "seed": 2026,
+        "rmse_ppm": [
+          183.0707550048828,
+          4.1364359855651855
+        ],
+        "r2": [
+          0.29616260528564453,
+          -1712721362944.0
+        ],
+        "lag_s": [
+          11.0,
+          -100.0
+        ],
+        "best_val_mse_normalized": 0.044474147260189056,
+        "selected_label_count": 960,
+        "requested_fraction": 1.0,
+        "actual_fraction": 1.0,
+        "iterations_completed": 65
+      }
+    ]
+  },
+  "1_0.01": {
+    "rmse_ppm": [
+      186.9634552001953,
+      4.33228063583374
+    ],
+    "rmse_std_ppm": [
+      null,
+      null
+    ],
+    "r2": [
+      0.2659124732017517,
+      -1878742401024.0
+    ],
+    "r2_std": [
+      null,
+      null
+    ],
+    "lag_s": [
+      11.0,
+      -100.0
+    ],
+    "seeds": [
+      2026
+    ],
+    "per_seed": [
+      {
+        "seed": 2026,
+        "rmse_ppm": [
+          186.9634552001953,
+          4.33228063583374
+        ],
+        "r2": [
+          0.2659124732017517,
+          -1878742401024.0
+        ],
+        "lag_s": [
+          11.0,
+          -100.0
+        ],
+        "best_val_mse_normalized": 0.04228336736559868,
+        "selected_label_count": 960,
+        "requested_fraction": 1.0,
+        "actual_fraction": 1.0,
+        "iterations_completed": 65
+      }
+    ]
+  },
+  "0.1_0": {
+    "rmse_ppm": [
+      372.25762939453125,
+      8.4998779296875
+    ],
+    "rmse_std_ppm": [
+      null,
+      null
+    ],
+    "r2": [
+      -1.910191535949707,
+      -7232018186240.0
+    ],
+    "r2_std": [
+      null,
+      null
+    ],
+    "lag_s": [
+      27.0,
+      -100.0
+    ],
+    "seeds": [
+      2026
+    ],
+    "per_seed": [
+      {
+        "seed": 2026,
+        "rmse_ppm": [
+          372.25762939453125,
+          8.4998779296875
+        ],
+        "r2": [
+          -1.910191535949707,
+          -7232018186240.0
+        ],
+        "lag_s": [
+          27.0,
+          -100.0
+        ],
+        "best_val_mse_normalized": 0.013581311330199242,
+        "selected_label_count": 200,
+        "requested_fraction": 0.1,
+        "actual_fraction": 0.20833333333333334,
+        "iterations_completed": 65
+      }
+    ]
+  },
+  "0.1_0.01": {
+    "rmse_ppm": [
+      341.2629699707031,
+      7.618037223815918
+    ],
+    "rmse_std_ppm": [
+      null,
+      null
+    ],
+    "r2": [
+      -1.4457533359527588,
+      -5809252597760.0
+    ],
+    "r2_std": [
+      null,
+      null
+    ],
+    "lag_s": [
+      20.0,
+      -100.0
+    ],
+    "seeds": [
+      2026
+    ],
+    "per_seed": [
+      {
+        "seed": 2026,
+        "rmse_ppm": [
+          341.2629699707031,
+          7.618037223815918
+        ],
+        "r2": [
+          -1.4457533359527588,
+          -5809252597760.0
+        ],
+        "lag_s": [
+          20.0,
+          -100.0
+        ],
+        "best_val_mse_normalized": 0.020319702103734016,
+        "selected_label_count": 200,
+        "requested_fraction": 0.1,
+        "actual_fraction": 0.20833333333333334,
+        "iterations_completed": 65
+      }
+    ]
+  },
+  "0.03_0": {
+    "rmse_ppm": [
+      372.25762939453125,
+      8.4998779296875
+    ],
+    "rmse_std_ppm": [
+      null,
+      null
+    ],
+    "r2": [
+      -1.910191535949707,
+      -7232018186240.0
+    ],
+    "r2_std": [
+      null,
+      null
+    ],
+    "lag_s": [
+      27.0,
+      -100.0
+    ],
+    "seeds": [
+      2026
+    ],
+    "per_seed": [
+      {
+        "seed": 2026,
+        "rmse_ppm": [
+          372.25762939453125,
+          8.4998779296875
+        ],
+        "r2": [
+          -1.910191535949707,
+          -7232018186240.0
+        ],
+        "lag_s": [
+          27.0,
+          -100.0
+        ],
+        "best_val_mse_normalized": 0.013581311330199242,
+        "selected_label_count": 200,
+        "requested_fraction": 0.03,
+        "actual_fraction": 0.20833333333333334,
+        "iterations_completed": 65
+      }
+    ]
+  },
+  "0.03_0.01": {
+    "rmse_ppm": [
+      341.2629699707031,
+      7.618037223815918
+    ],
+    "rmse_std_ppm": [
+      null,
+      null
+    ],
+    "r2": [
+      -1.4457533359527588,
+      -5809252597760.0
+    ],
+    "r2_std": [
+      null,
+      null
+    ],
+    "lag_s": [
+      20.0,
+      -100.0
+    ],
+    "seeds": [
+      2026
+    ],
+    "per_seed": [
+      {
+        "seed": 2026,
+        "rmse_ppm": [
+          341.2629699707031,
+          7.618037223815918
+        ],
+        "r2": [
+          -1.4457533359527588,
+          -5809252597760.0
+        ],
+        "lag_s": [
+          20.0,
+          -100.0
+        ],
+        "best_val_mse_normalized": 0.020319702103734016,
+        "selected_label_count": 200,
+        "requested_fraction": 0.03,
+        "actual_fraction": 0.20833333333333334,
+        "iterations_completed": 65
+      }
+    ]
+  },
+  "physics_only": {
+    "rmse_ppm": [
+      194.56675720214844,
+      5.920469284057617
+    ],
+    "r2": [
+      0.20499169826507568,
+      -3508700708864.0
+    ],
+    "lag_s": [
+      11.0,
+      -100.0
+    ]
+  },
+  "_metadata": {
+    "gas_labels": [
+      "CO",
+      "ethylene"
+    ],
+    "mode": "quick",
+    "grid_configurations": 6,
+    "all_45_experiments_completed": false,
+    "labeled_block_duration_s": 200,
+    "physics_residual_on_unlabeled_train": true,
+    "physics_residual_on_test": false,
+    "validation_is_last_20_percent_of_train": true,
+    "evaluation_target_note": "UCI322 records setpoints, used as concentration reference/proxy; chamber state is unmeasured."
+  }
+}

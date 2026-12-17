@@ -1,0 +1,244 @@
+{
+  "1_1_uniform_grid": {
+    "timestamp_audit": {
+      "original_rows": 339994,
+      "uniform_rows": 340001,
+      "duplicate_timestamps": 9947,
+      "missing_intervals": 9954,
+      "negative_intervals": 0,
+      "median_raw_dt_s": 0.010009765625,
+      "nominal_fs_hz": 100.0,
+      "time_begin_s": 0.0,
+      "time_end_s": 3400.0,
+      "gas": "CO",
+      "preview": true,
+      "sensor2_faulty_in_CO": true,
+      "warmup_excluded_from_training_before_s": 1200
+    },
+    "signal_shape": [
+      340001,
+      16
+    ],
+    "resolution_s": 0.01,
+    "mode": "quick",
+    "note": "Full dataset statistics only in full mode."
+  },
+  "1_2_welch_psd": {
+    "fs_hz": 100,
+    "channel_results": {
+      "ch1": {
+        "power_99_below_hz": 0.018310546875,
+        "above_5hz_peak_hz": 40.00244140625
+      },
+      "ch4": {
+        "power_99_below_hz": 0.0244140625,
+        "above_5hz_peak_hz": 40.00244140625
+      },
+      "ch8": {
+        "power_99_below_hz": 0.0244140625,
+        "above_5hz_peak_hz": 39.984130859375
+      }
+    },
+    "note": "Dampak desimasi tanpa anti-aliasing: interferensi >0.5 Hz terlipat ke bawah 0.5 Hz."
+  },
+  "1_3_fir_decimation": {
+    "fs_initial_hz": 100,
+    "fs_after_stage1_hz": 10,
+    "fs_final_hz": 1,
+    "fir_stage1": {
+      "taps": 121,
+      "cutoff_hz": 4.0
+    },
+    "fir_stage2": {
+      "taps": 121,
+      "cutoff_hz": 0.4
+    },
+    "max_error_vs_scipy_decimate": 135.1548558519471,
+    "verification_note": "SciPy decimate uses a DIFFERENT prototype filter, hence max error is not expected to be zero.",
+    "cache_rows": 3401,
+    "cache_path": "cache/uci322_1hz.npz",
+    "mode": "quick"
+  },
+  "1_4_sg_derivative": {
+    "sampling_hz": 1.0,
+    "channel": 1,
+    "results": {
+      "window_11": {
+        "derivative_std": 17.568500652417796,
+        "difference_std": 18.06242971413527,
+        "roughness_ratio": 0.9726543400010074
+      },
+      "window_31": {
+        "derivative_std": 16.793550540285512,
+        "difference_std": 18.06242971413527,
+        "roughness_ratio": 0.9297503606141266
+      }
+    }
+  },
+  "1_5_step_response": {
+    "channels": [
+      {
+        "channel": 1,
+        "n_events": 17,
+        "tau_up_median_s": 20.0,
+        "tau_down_median_s": 75.0,
+        "delay_median_s": 15.0,
+        "cross_corr_lag_s": 39.0,
+        "cross_corr_peak": 0.5266512002480155
+      },
+      {
+        "channel": 2,
+        "excluded_faulty": true
+      },
+      {
+        "channel": 3,
+        "n_events": 17,
+        "tau_up_median_s": 10.0,
+        "tau_down_median_s": 45.0,
+        "delay_median_s": 15.0,
+        "cross_corr_lag_s": -101.0,
+        "cross_corr_peak": -0.2879476598041298
+      },
+      {
+        "channel": 4,
+        "n_events": 17,
+        "tau_up_median_s": 10.0,
+        "tau_down_median_s": 45.0,
+        "delay_median_s": 15.0,
+        "cross_corr_lag_s": 22.0,
+        "cross_corr_peak": 0.36755163871865926
+      },
+      {
+        "channel": 5,
+        "n_events": 17,
+        "tau_up_median_s": 6.0,
+        "tau_down_median_s": 30.0,
+        "delay_median_s": 10.0,
+        "cross_corr_lag_s": 19.0,
+        "cross_corr_peak": 0.49057721463861576
+      },
+      {
+        "channel": 6,
+        "n_events": 17,
+        "tau_up_median_s": 6.0,
+        "tau_down_median_s": 20.0,
+        "delay_median_s": 10.0,
+        "cross_corr_lag_s": 18.0,
+        "cross_corr_peak": 0.31128344055480833
+      },
+      {
+        "channel": 7,
+        "n_events": 17,
+        "tau_up_median_s": 6.0,
+        "tau_down_median_s": 30.0,
+        "delay_median_s": 10.0,
+        "cross_corr_lag_s": -101.0,
+        "cross_corr_peak": -0.29930465660851796
+      },
+      {
+        "channel": 8,
+        "n_events": 17,
+        "tau_up_median_s": 6.0,
+        "tau_down_median_s": 30.0,
+        "delay_median_s": 10.0,
+        "cross_corr_lag_s": -84.0,
+        "cross_corr_peak": -0.3492684095398485
+      },
+      {
+        "channel": 9,
+        "n_events": 17,
+        "tau_up_median_s": 45.0,
+        "tau_down_median_s": 90.0,
+        "delay_median_s": 20.0,
+        "cross_corr_lag_s": 43.0,
+        "cross_corr_peak": 0.6994813732053556
+      },
+      {
+        "channel": 10,
+        "n_events": 17,
+        "tau_up_median_s": 30.0,
+        "tau_down_median_s": 90.0,
+        "delay_median_s": 20.0,
+        "cross_corr_lag_s": 46.0,
+        "cross_corr_peak": 0.7271015317795355
+      },
+      {
+        "channel": 11,
+        "n_events": 17,
+        "tau_up_median_s": 10.0,
+        "tau_down_median_s": 45.0,
+        "delay_median_s": 15.0,
+        "cross_corr_lag_s": -82.0,
+        "cross_corr_peak": -0.41949592691607085
+      },
+      {
+        "channel": 12,
+        "n_events": 17,
+        "tau_up_median_s": 10.0,
+        "tau_down_median_s": 45.0,
+        "delay_median_s": 15.0,
+        "cross_corr_lag_s": 22.0,
+        "cross_corr_peak": 0.4550145970043435
+      },
+      {
+        "channel": 13,
+        "n_events": 17,
+        "tau_up_median_s": 6.0,
+        "tau_down_median_s": 30.0,
+        "delay_median_s": 10.0,
+        "cross_corr_lag_s": 19.0,
+        "cross_corr_peak": 0.5902072595253782
+      },
+      {
+        "channel": 14,
+        "n_events": 17,
+        "tau_up_median_s": 6.0,
+        "tau_down_median_s": 30.0,
+        "delay_median_s": 10.0,
+        "cross_corr_lag_s": 20.0,
+        "cross_corr_peak": 0.5930932331518102
+      },
+      {
+        "channel": 15,
+        "n_events": 17,
+        "tau_up_median_s": 6.0,
+        "tau_down_median_s": 45.0,
+        "delay_median_s": 10.0,
+        "cross_corr_lag_s": -85.0,
+        "cross_corr_peak": -0.436140367046676
+      },
+      {
+        "channel": 16,
+        "n_events": 17,
+        "tau_up_median_s": 6.0,
+        "tau_down_median_s": 30.0,
+        "delay_median_s": 10.0,
+        "cross_corr_lag_s": 18.0,
+        "cross_corr_peak": 0.4837830492342421
+      }
+    ],
+    "chamber_tau_theory_s": 12,
+    "method_note": "Discrete delayed 1st-order grid fit; report limitations and cross-correlation signs.",
+    "mode": "quick"
+  },
+  "1_6_uci308_spectrum": {
+    "sample_exp": 101,
+    "sample_label": "eth-0.1",
+    "fs_hz": 25,
+    "breathing_frequency_hz": 0.07692307692307693,
+    "frequency_resolution_hz": 0.007692307692307693,
+    "harmonics_hz": [
+      0.07692307692307693,
+      0.15384615384615385,
+      0.23076923076923078
+    ],
+    "filter": {
+      "order": 3,
+      "lp_hz": 0.01,
+      "hp_hz": 0.07,
+      "phase": "forward-backward"
+    },
+    "feature_rows": 208,
+    "feature_note": "Comparison is exploratory; exact original cycle-alignment and amplitude definition may differ."
+  }
+}

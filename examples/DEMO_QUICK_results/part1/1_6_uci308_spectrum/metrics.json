@@ -1,0 +1,20 @@
+{
+  "sample_exp": 101,
+  "sample_label": "eth-0.1",
+  "fs_hz": 25,
+  "breathing_frequency_hz": 0.07692307692307693,
+  "frequency_resolution_hz": 0.007692307692307693,
+  "harmonics_hz": [
+    0.07692307692307693,
+    0.15384615384615385,
+    0.23076923076923078
+  ],
+  "filter": {
+    "order": 3,
+    "lp_hz": 0.01,
+    "hp_hz": 0.07,
+    "phase": "forward-backward"
+  },
+  "feature_rows": 208,
+  "feature_note": "Comparison is exploratory; exact original cycle-alignment and amplitude definition may differ."
+}

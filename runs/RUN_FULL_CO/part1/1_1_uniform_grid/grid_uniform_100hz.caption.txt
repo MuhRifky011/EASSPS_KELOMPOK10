@@ -1,0 +1,1 @@
+Gambar: hasil interpolasi UCI 322 ke grid 100 Hz.

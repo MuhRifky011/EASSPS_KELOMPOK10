@@ -1,0 +1,26 @@
+{
+  "mode": "full",
+  "gas": "CO",
+  "json_outputs": {
+    "part1_metrics.json": true,
+    "part2_metrics.json": false,
+    "part3_results.json": false,
+    "part4_results.json": false
+  },
+  "figures": [
+    "report_assets\\figures\\1_1_uniform_grid_grid_uniform_100hz.pdf",
+    "report_assets\\figures\\1_1_uniform_grid_grid_uniform_100hz.png"
+  ],
+  "tables": [],
+  "report_assets": {
+    "selected_figures": [],
+    "selected_tables": [],
+    "latex_main": "report_assets\\main.tex"
+  },
+  "completed_steps": [
+    "audit/datasets",
+    "part1/1_1_uniform_grid"
+  ],
+  "ready_for_submission": false,
+  "warning": "Presence does NOT imply the scientific requirements have all passed validation."
+}

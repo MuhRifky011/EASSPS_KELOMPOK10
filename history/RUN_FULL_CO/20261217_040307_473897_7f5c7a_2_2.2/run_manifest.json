@@ -1,0 +1,144 @@
+{
+  "project": "EAS SPS PINN 2026/2027",
+  "mode": "full",
+  "gas": "CO",
+  "seed": 2026,
+  "records": {
+    "audit/datasets": {
+      "completed_utc": "2026-12-16T20:32:16.382149+00:00",
+      "files": [
+        "dataset_audit.json"
+      ],
+      "notes": "",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part1/1_1_uniform_grid": {
+      "completed_utc": "2026-12-16T20:33:36.568383+00:00",
+      "files": [
+        "part1\\1_1_uniform_grid\\grid_uniform_100hz.png",
+        "part1\\1_1_uniform_grid\\metrics.json"
+      ],
+      "notes": "",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part1/1_2_welch_psd": {
+      "completed_utc": "2026-12-16T20:34:33.869577+00:00",
+      "files": [
+        "part1\\1_2_welch_psd\\psd_100hz.png",
+        "part1\\1_2_welch_psd\\power_99_percent.csv",
+        "part1\\1_2_welch_psd\\metrics.json"
+      ],
+      "notes": "",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part1/1_3_fir_decimation": {
+      "completed_utc": "2026-12-16T20:35:12.479520+00:00",
+      "files": [
+        "part1\\1_3_fir_decimation\\fir_anti_alias_frequency_response.png",
+        "part1\\1_3_fir_decimation\\metrics.json"
+      ],
+      "notes": "",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part1/1_4_sg_derivative": {
+      "completed_utc": "2026-12-16T20:35:17.800677+00:00",
+      "files": [
+        "part1\\1_4_sg_derivative\\sg_derivative_comparison.png",
+        "part1\\1_4_sg_derivative\\metrics.json"
+      ],
+      "notes": "",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part1/1_5_step_response": {
+      "completed_utc": "2026-12-16T20:35:45.734736+00:00",
+      "files": [
+        "part1\\1_5_step_response\\tau_delay_per_sensor.csv",
+        "part1\\1_5_step_response\\step_response_example.png",
+        "part1\\1_5_step_response\\metrics.json"
+      ],
+      "notes": "",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part1/1_6_uci308_spectrum": {
+      "completed_utc": "2026-12-16T20:36:06.734958+00:00",
+      "files": [
+        "part1\\1_6_uci308_spectrum\\uci308_spectrum.png",
+        "part1\\1_6_uci308_spectrum\\uci308_low_high_components.png",
+        "part1\\1_6_uci308_spectrum\\uci308_13cycles_alf_ahf.csv",
+        "part1\\1_6_uci308_spectrum\\metrics.json"
+      ],
+      "notes": "",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part2/2_1_to_2_5": {
+      "completed_utc": "2026-12-16T21:02:46.234228+00:00",
+      "files": [
+        "part2\\mox_parameters.pt",
+        "part2\\part2_metrics.json",
+        "part2\\sensor_parameters_and_r2.csv",
+        "part2\\part2_measured_vs_simulated.png"
+      ],
+      "notes": "Quick mode trains on a shortened interval, not a full assessment.",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part2/2.1": {
+      "completed_utc": "2026-12-16T21:02:46.242232+00:00",
+      "files": [
+        "part2\\2_1_physics_model\\metrics.json",
+        "part2\\2_1_physics_model\\mox_parameters.pt"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part2/2.2": {
+      "completed_utc": "2026-12-16T21:02:46.249266+00:00",
+      "files": [
+        "part2\\2_2_multiple_shooting\\metrics.json",
+        "part2\\2_2_multiple_shooting\\sensor_parameters_and_r2.csv"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part2/2.3": {
+      "completed_utc": "2026-12-16T21:02:46.256465+00:00",
+      "files": [
+        "part2\\2_3_r2_metrics\\metrics.json",
+        "part2\\2_3_r2_metrics\\sensor_parameters_and_r2.csv"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part2/2.4": {
+      "completed_utc": "2026-12-16T21:02:46.265335+00:00",
+      "files": [
+        "part2\\2_4_ablation\\metrics.json"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "full",
+      "status": "completed"
+    },
+    "part2/2.5": {
+      "completed_utc": "2026-12-16T21:02:46.273855+00:00",
+      "files": [
+        "part2\\2_5_model_vs_measured\\metrics.json",
+        "part2\\2_5_model_vs_measured\\part2_measured_vs_simulated.png",
+        "part2\\2_5_model_vs_measured\\part2_measured_vs_simulated.pdf"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "full",
+      "status": "completed"
+    }
+  },
+  "notice": "quick mode is a PREVIEW; full mode is required for assessment."
+}

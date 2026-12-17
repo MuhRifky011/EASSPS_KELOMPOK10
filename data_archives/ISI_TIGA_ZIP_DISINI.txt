@@ -1,0 +1,6 @@
+Letakkan tiga ZIP original berikut di folder ini (tanpa ekstraksi):
+1. gas+sensor+array+under+dynamic+gas+mixtures.zip
+2. gas+sensor+array+under+flow+modulation.zip
+3. gas+sensor+array+drift+dataset+at+different+concentrations.zip
+
+Jalankan START_EAS_PINN.bat sesudah menyalin data.

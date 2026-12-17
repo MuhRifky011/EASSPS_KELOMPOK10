@@ -1,0 +1,124 @@
+{
+  "project": "EAS SPS PINN 2026/2027",
+  "mode": "quick",
+  "gas": "CO",
+  "seed": 2026,
+  "records": {
+    "part1/1_3_fir_decimation": {
+      "completed_utc": "2026-12-16T14:45:24.953950+00:00",
+      "files": [
+        "part1\\1_3_fir_decimation\\fir_anti_alias_frequency_response.png",
+        "part1\\1_3_fir_decimation\\metrics.json"
+      ],
+      "notes": "",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part1/1_4_sg_derivative": {
+      "completed_utc": "2026-12-16T14:45:25.321462+00:00",
+      "files": [
+        "part1\\1_4_sg_derivative\\sg_derivative_comparison.png",
+        "part1\\1_4_sg_derivative\\metrics.json"
+      ],
+      "notes": "",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "audit/datasets": {
+      "completed_utc": "2026-12-16T20:31:59.820363+00:00",
+      "files": [
+        "dataset_audit.json"
+      ],
+      "notes": "",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4_1": {
+      "completed_utc": "2026-12-16T23:13:57.911769+00:00",
+      "files": [
+        "part4\\part4_input_5hz.png",
+        "part4\\part4_preprocessing.json"
+      ],
+      "notes": "",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4_2_to_4_6": {
+      "completed_utc": "2026-12-16T23:14:14.862661+00:00",
+      "files": [
+        "part4\\part4_exp101_model.pt",
+        "part4\\part4_exp101_latent_and_fit.png",
+        "part4\\part4_exp101_frequency_validation.png",
+        "part4\\part4_tau_stability.csv",
+        "part4\\part4_results.json"
+      ],
+      "notes": "Subtasks 4.2–4.6 evaluated together; 3 classes only in FULL mode.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4.1": {
+      "completed_utc": "2026-12-16T23:14:14.885509+00:00",
+      "files": [
+        "part4\\4_1_anti_alias_5hz\\metrics.json",
+        "part4\\4_1_anti_alias_5hz\\part4_input_5hz.png",
+        "part4\\4_1_anti_alias_5hz\\part4_input_5hz.pdf"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4.2": {
+      "completed_utc": "2026-12-16T23:14:14.893116+00:00",
+      "files": [
+        "part4\\4_2_autograd_model\\metrics.json",
+        "part4\\4_2_autograd_model\\part4_exp101_latent_and_fit.png",
+        "part4\\4_2_autograd_model\\part4_exp101_latent_and_fit.pdf"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4.3": {
+      "completed_utc": "2026-12-16T23:14:14.901134+00:00",
+      "files": [
+        "part4\\4_3_constraints\\metrics.json"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4.4": {
+      "completed_utc": "2026-12-16T23:14:14.906931+00:00",
+      "files": [
+        "part4\\4_4_latent_signal\\metrics.json",
+        "part4\\4_4_latent_signal\\part4_exp101_latent_and_fit.png",
+        "part4\\4_4_latent_signal\\part4_exp101_latent_and_fit.pdf"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4.5": {
+      "completed_utc": "2026-12-16T23:14:14.914833+00:00",
+      "files": [
+        "part4\\4_5_frequency_validation\\metrics.json",
+        "part4\\4_5_frequency_validation\\part4_exp101_frequency_validation.png",
+        "part4\\4_5_frequency_validation\\part4_exp101_frequency_validation.pdf"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    },
+    "part4/4.6": {
+      "completed_utc": "2026-12-16T23:14:14.923112+00:00",
+      "files": [
+        "part4\\4_6_three_classes_stability\\metrics.json",
+        "part4\\4_6_three_classes_stability\\part4_tau_stability.csv"
+      ],
+      "notes": "Derived from actual group computation, not synthetic data.",
+      "mode": "quick",
+      "status": "completed"
+    }
+  },
+  "notice": "quick mode is a PREVIEW; full mode is required for assessment."
+}

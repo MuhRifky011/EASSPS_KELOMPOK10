@@ -1,0 +1,18 @@
+{
+  "fs_initial_hz": 100,
+  "fs_after_stage1_hz": 10,
+  "fs_final_hz": 1,
+  "fir_stage1": {
+    "taps": 121,
+    "cutoff_hz": 4.0
+  },
+  "fir_stage2": {
+    "taps": 121,
+    "cutoff_hz": 0.4
+  },
+  "max_error_vs_scipy_decimate": 135.15485585194688,
+  "verification_note": "SciPy decimate uses a DIFFERENT prototype filter, hence max error is not expected to be zero.",
+  "cache_rows": 3401,
+  "cache_path": "cache/uci322_1hz.npz",
+  "mode": "quick"
+}

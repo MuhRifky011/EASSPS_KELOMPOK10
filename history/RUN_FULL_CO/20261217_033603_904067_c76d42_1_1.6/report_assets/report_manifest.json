@@ -1,0 +1,18 @@
+{
+  "figures": [
+    "report_assets\\figures\\1_1_uniform_grid_grid_uniform_100hz.pdf",
+    "report_assets\\figures\\1_1_uniform_grid_grid_uniform_100hz.png",
+    "report_assets\\figures\\1_2_welch_psd_psd_100hz.pdf",
+    "report_assets\\figures\\1_2_welch_psd_psd_100hz.png",
+    "report_assets\\figures\\1_3_fir_decimation_fir_anti_alias_frequency_response.pdf",
+    "report_assets\\figures\\1_3_fir_decimation_fir_anti_alias_frequency_response.png",
+    "report_assets\\figures\\1_4_sg_derivative_sg_derivative_comparison.pdf",
+    "report_assets\\figures\\1_4_sg_derivative_sg_derivative_comparison.png",
+    "report_assets\\figures\\1_5_step_response_step_response_example.pdf",
+    "report_assets\\figures\\1_5_step_response_step_response_example.png"
+  ],
+  "tables": [
+    "report_assets\\tables\\1_2_welch_psd_power_99_percent.csv",
+    "report_assets\\tables\\1_5_step_response_tau_delay_per_sensor.csv"
+  ]
+}

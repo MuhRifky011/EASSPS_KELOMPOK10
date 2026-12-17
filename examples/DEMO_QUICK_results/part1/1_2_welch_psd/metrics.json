@@ -1,0 +1,18 @@
+{
+  "fs_hz": 100,
+  "channel_results": {
+    "ch1": {
+      "power_99_below_hz": 0.018310546875,
+      "above_5hz_peak_hz": 40.00244140625
+    },
+    "ch4": {
+      "power_99_below_hz": 0.0244140625,
+      "above_5hz_peak_hz": 40.00244140625
+    },
+    "ch8": {
+      "power_99_below_hz": 0.0244140625,
+      "above_5hz_peak_hz": 39.984130859375
+    }
+  },
+  "note": "Dampak desimasi tanpa anti-aliasing: interferensi >0.5 Hz terlipat ke bawah 0.5 Hz."
+}

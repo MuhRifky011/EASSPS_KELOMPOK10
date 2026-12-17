@@ -1,0 +1,14 @@
+{
+  "labels": [
+    "eth-0.1"
+  ],
+  "chosen_exps": [
+    101
+  ],
+  "original_fs": 25,
+  "output_fs": 5,
+  "fir": {
+    "cutoff_hz": 2.0,
+    "taps": 121
+  }
+}
