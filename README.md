@@ -1,86 +1,94 @@
-EAS SPS — Physics-Informed Neural Network (PINN) Laboratory
+# EAS SPS — Physics-Informed Neural Network (PINN) Laboratory
 
-Proyek ini dibuat untuk memenuhi tugas Evaluasi Akhir Semester (EAS) Sistem Pengolahan Sinyal (SPS) Semester Ganjil 2026/2027.
+## Identitas Kelompok
 
-Identitas Kelompok
+**Evaluasi Akhir Semester (EAS)**  
+**Mata Kuliah: Sistem Pengolahan Sinyal (SPS)**  
+**Semester Ganjil 2026/2027**
 
-Kelompok 10 — Kelas 3C
+### Kelompok 10 — Kelas 3C
 
-Nama Anggota| NRP
-Wisnu Istiawan| 2042251021
-Muhammad Rifky Assyabani Asri| 2042251011
-Kenya Yuriska Haryono Putri| 2042251077
+| No. | Nama Anggota | NRP |
+|:---:|---|---|
+| 1 | Wisnu Istiawan | 2042251021 |
+| 2 | Muhammad Rifky Assyabani Asri | 2042251011 |
+| 3 | Kenya Yuriska Haryono Putri | 2042251077 |
 
-Departemen Teknik Instrumentasi
-Fakultas Vokasi
-Institut Teknologi Sepuluh Nopember (ITS)
+**Dosen Pengampu:** Ahmad Radhy, S.Si., M.Si.
 
-Deskripsi Proyek
-
-EAS SPS PINN Laboratory merupakan aplikasi desktop berbasis Python, PyTorch, dan PySide6 yang dikembangkan untuk mengintegrasikan pengolahan sinyal digital, identifikasi sistem dinamik, serta estimasi konsentrasi gas menggunakan pendekatan Physics-Informed Neural Network (PINN).
-
-
-
-Dataset
-
-Dataset| Deskripsi| Penggunaan
-UCI 322| Gas Sensor Array Under Dynamic Gas Mixtures| Bagian 1, 2, dan 3
-UCI 308| Gas Sensor Array Under Flow Modulation| Bagian 1 dan 4
-UCI 270| Gas Sensor Array Drift at Different Concentrations| Bagian Bonus
-
-Seluruh dataset bersumber dari UCI Machine Learning Repository.
-
-Tahapan Pengerjaan EAS
-
-Bagian| Metode| Bobot
-Bagian 1| Prapemrosesan dan Analisis Sinyal Digital| 20%
-Bagian 2| P1 — Identifikasi Sistem dengan Simulasi Terdiferensiasi| 25%
-Bagian 3| P2 — Inverse PINN untuk Estimasi Konsentrasi Gas| 30%
-Bagian 4| P3 — Continuous-time PINN dengan Autograd| 25%
-Bonus| Analisis Sensor Drift| +10 poin
-
-Teknologi yang Digunakan
-
-- Python
-- PyTorch
-- PySide6 (Qt)
-- NumPy
-- Pandas
-- Matplotlib
-- SciPy sebagai pembanding dan verifikasi
-- LaTeX untuk penyusunan laporan
-
-Cara Menjalankan Aplikasi
-
-1. Unduh atau clone repository.
-2. Masukkan ketiga ZIP dataset ke folder "data_archives".
-3. Jalankan "START_EAS_PINN.bat".
-4. Tentukan Run ID dan pilih mode Quick atau Full.
-5. Jalankan Data Manager.
-6. Jalankan Bagian 1 hingga Bagian 4 secara berurutan.
-7. Jalankan Bagian Bonus apabila diperlukan.
-8. Pilih Results & Export untuk menyimpan seluruh hasil eksperimen.
-
-Mode Quick digunakan untuk pengujian awal, sedangkan mode Full digunakan untuk menjalankan konfigurasi eksperimen lengkap.
-
-Output Eksperimen
-
-Hasil pengolahan dan pelatihan disimpan secara otomatis, meliputi:
-
-- "part1_metrics.json"
-- "part2_metrics.json"
-- "part3_results.json"
-- "part4_results.json"
-- "bonus_results.json"
-- Grafik hasil eksperimen dalam format PNG dan PDF.
-- Tabel hasil evaluasi dalam format CSV.
-- Checkpoint model PyTorch.
-- Laporan hasil eksperimen.
-
-Catatan
-
-Proyek ini dikembangkan untuk kepentingan akademik dalam memenuhi tugas Evaluasi Akhir Semester Sistem Pengolahan Sinyal. Hasil eksperimen, termasuk keterbatasan validasi frekuensi, pemodelan sensor, dan pendekatan eksploratif pada analisis drift, didokumentasikan sebagai bagian dari evaluasi penelitian.
+**Departemen Teknik Instrumentasi**  
+**Fakultas Vokasi**  
+**Institut Teknologi Sepuluh Nopember (ITS)**
 
 ---
 
-Kelompok 10 | Teknik Instrumentasi 3C | Fakultas Vokasi | Institut Teknologi Sepuluh Nopember | 2026/2027
+## Deskripsi Proyek
+
+Proyek ini dikembangkan untuk memenuhi tugas Evaluasi Akhir Semester (EAS) mata kuliah Sistem Pengolahan Sinyal dengan mengimplementasikan Physics-Informed Neural Network (PINN) pada data larik sensor gas.
+
+Sistem dikembangkan dalam bentuk aplikasi desktop menggunakan Python, PyTorch, dan PySide6 untuk mengintegrasikan prapemrosesan sinyal, identifikasi sistem dinamik, estimasi konsentrasi gas, pelatihan model, serta evaluasi hasil eksperimen.
+
+Seluruh tahapan dapat dijalankan melalui antarmuka aplikasi tanpa perlu menjalankan setiap program secara manual melalui terminal.
+
+---
+
+## Dataset
+
+| Dataset | Deskripsi | Penggunaan |
+|---|---|---|
+| UCI 322 | Gas Sensor Array Under Dynamic Gas Mixtures | Bagian 1, 2, dan 3 |
+| UCI 308 | Gas Sensor Array Under Flow Modulation | Bagian 1 dan 4 |
+| UCI 270 | Gas Sensor Array Drift at Different Concentrations | Bonus |
+
+### Sumber Dataset
+
+- [UCI 322 — Dynamic Gas Mixtures](https://doi.org/10.24432/C5WP4C)
+- [UCI 308 — Flow Modulation](https://doi.org/10.24432/C5BG7G)
+- [UCI 270 — Sensor Drift](https://doi.org/10.24432/C5MK6M)
+
+---
+
+## Tahapan Pengerjaan EAS
+
+### Bagian 1 — Prapemrosesan dan Analisis Sinyal (20%)
+
+- 1.1 Interpolasi grid seragam 100 Hz
+- 1.2 Welch Power Spectral Density
+- 1.3 FIR Anti-Aliasing dan Desimasi
+- 1.4 Savitzky–Golay Derivative
+- 1.5 Step Response dan Cross-Correlation
+- 1.6 UCI 308 Spectral Analysis
+
+### Bagian 2 — P1: Identifikasi Sistem (25%)
+
+- Pemodelan chamber dan sensor MOX
+- Multiple Shooting
+- Identifikasi parameter fisika
+- Evaluasi R² train dan test
+- Eksperimen ablasi
+- Measured vs Simulated Response
+
+### Bagian 3 — P2: Inverse PINN (30%)
+
+- Estimasi konsentrasi CO dan etilena
+- Physics-Informed Loss Function
+- Grid 45 konfigurasi pelatihan
+- Physics-only dan Data-only Baseline
+- Evaluasi RMSE, R², dan Time Lag
+- Heatmap dan visualisasi prediksi
+
+### Bagian 4 — P3: Continuous-Time PINN (25%)
+
+- Preprocessing UCI 308 pada 5 Hz
+- Fourier Neural Network
+- PyTorch Autograd
+- Identifikasi masukan laten
+- Validasi domain frekuensi
+- Evaluasi stabilitas tiga sampel
+
+### Bonus — Sensor Drift (+10)
+
+- Analisis Exponential Moving Average (EMA)
+- Regresi konsentrasi
+- Analisis drift antar-batch
+- Evaluasi RMSE relatif
